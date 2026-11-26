@@ -14,7 +14,7 @@ TEAM = 'NC Wolfpack 11U'
 OPP_CODES = {  # short code per opponent, used in place of opposing players' names
     'Sox 11U': 'SOX', 'OutKast Baseball Club 10U': 'OTKS', 'Carlsbad Crew - Stanford 11U': 'CRLS',
     'San Marcos Impact 11U': 'SNMR', '11U (OG) - San Diego Hawks': 'HAWKS', 'Owls 11u': 'OWLS',
-    'High Standards 11U': 'HGHS', 'AZBC 2034 DF 11U': 'AZBC', 'Dynasty Baseball 11U Moody': 'DYNS',
+    'High Standards 11U': 'HGHS', 'AZBC 2034 DF 11U': 'AZBC', 'Dynasty Baseball 11U Moody': 'DYNS', 'La Costa Riptide 11U': 'LCST',
 }
 SPELLING = {'N Koletsou': 'N Koletsos'}  # roster spelling
 

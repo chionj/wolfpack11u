@@ -1,0 +1,62 @@
+T1 ~ Pop Out/1 Out ~ X ~ LCST #24 pops out to pitcher G Balogh.
+T1 ~ Ground Out/2 Outs ~ CBBX ~ LCST #22 grounds out, second baseman N Koletsos to first baseman A Kasak.
+T1 ~ Fly Out/3 Outs ~ BX ~ LCST #19 flies out to pitcher G Balogh.
+B1 ~ Walk ~ BB{Lineup changed: LCST #19 in at pitcher}BB ~ A Stanford walks.
+B1 ~ Walk/1 Out ~ BCC{A Stanford advances to 1st}{A Stanford picked off at 1st}{pitcher}BBB ~ A Kasak walks.
+B1 ~ Strikeout/2 Outs ~ BP1CCBC ~ G Balogh strikes out looking, A Kasak remains at 1st.
+B1 ~ Single/LCST 0 - NCWL 1 ~ C{A Kasak steals 2nd}CB{A Kasak advances to 3rd on passed ball}FX ~ R Johnson singles on a line drive, pitcher to catcher LCST #19, R Johnson advances to 2nd on error by catcher LCST #19, A Kasak scores.
+B1 ~ Strikeout/3 Outs ~ CCS ~ B Currier strikes out swinging.
+T2 ~ Walk ~ CCBBBB ~ LCST #16 walks, G Balogh pitching.
+T2 ~ Double/LCST 1 - NCWL 1 ~ {LCST #16 steals 2nd}BC{LCST #16 advances to 3rd on passed ball}FX ~ doubles on a fly ball to left fielder C Ponsford, LCST #16 scores.
+T2 ~ Walk ~ BB{advances to 3rd on passed ball}BB ~ walks, G Balogh pitching, remains at 3rd.
+T2 ~ Single/LCST 2 - NCWL 1 ~ {scores on passed ball}B{advances to 2nd on passed ball}CBCBX ~ LCST #9 singles on a fly ball to left fielder C Ponsford, held up at 2nd.
+T2 ~ Double/LCST 3 - NCWL 1 ~ X ~ LCST #23 doubles on a ground ball to right fielder J Grissinger, scores, LCST #9 advances to 3rd.
+T2 ~ Strikeout/1 Out ~ CCC ~ LCST #44 strikes out looking, G Balogh pitching, LCST #9 remains at 3rd, LCST #23 remains at 2nd.
+T2 ~ Fly Out/2 Outs ~ BX ~ LCST #82 flies out to left fielder C Ponsford, LCST #9 remains at 3rd, LCST #23 remains at 2nd.
+T2 ~ Hit By Pitch ~ CB ~ LCST #24 is hit by pitch, G Balogh pitching, LCST #9 remains at 3rd, LCST #23 remains at 2nd.
+T2 ~ Double/LCST 4 - NCWL 1 / 3 Outs ~ {Lineup changed: Pinch runner in for third baseman LCST #24}BX ~ LCST #22 doubles on a fly ball to left fielder C Ponsford, LCST #23 out advancing to home, LCST #9 scores, advances to 3rd.
+B2 ~ Line Out/1 Out ~ BX ~ J Grissinger lines out to second baseman LCST #82.
+B2 ~ Strikeout/2 Outs ~ CCBFBBC ~ C Ponsford strikes out looking, LCST #44 pitching.
+B2 ~ Ground Out/3 Outs ~ X ~ N Fujishiro grounds out to shortstop LCST #22.
+T3 ~ Fly Out/1 Out ~ BCX ~ LCST #19 flies out to third baseman R Johnson.
+T3 ~ Single ~ BBCX ~ LCST #16 singles on a hard ground ball to center fielder C Ponsford.
+T3 ~ Hit By Pitch ~ C{LCST #16 steals 2nd}{LCST #16 steals 3rd}CB ~ is hit by pitch, A Stanford pitching, LCST #16 remains at 3rd.
+T3 ~ Strikeout/2 Outs ~ {steals 2nd}CCBC ~ strikes out looking, A Stanford pitching, LCST #16 remains at 3rd, remains at 2nd.
+T3 ~ Strikeout/3 Outs ~ CBBBSS ~ LCST #9 strikes out swinging, A Stanford pitching.
+B3 ~ Ground Out/1 Out ~ FBX ~ N Koletsos grounds out to shortstop LCST #22.
+B3 ~ Strikeout/2 Outs ~ CSS ~ L Mercuriali strikes out swinging, LCST #23 pitching.
+B3 ~ Walk ~ BBCBB ~ B Osterberg walks, LCST #23 pitching.
+B3 ~ Fly Out/3 Outs ~ X ~ H Nichols flies out to second baseman LCST #16.
+T4 ~ Ground Out/1 Out ~ X ~ LCST #23 grounds out, third baseman R Johnson to first baseman A Kasak.
+T4 ~ Ground Out/2 Outs ~ BX ~ LCST #44 grounds out, second baseman H Nichols to first baseman A Kasak.
+T4 ~ Strikeout/3 Outs ~ BCBBCC ~ LCST #82 strikes out looking, A Stanford pitching.
+B4 ~ Walk ~ {Lineup changed: LCST #23 in at pitcher}BBCBB ~ A Stanford walks, LCST #24 pitching.
+B4 ~ Strikeout/1 Out ~ F{A Stanford steals 2nd}BBP2BFS ~ A Kasak strikes out swinging, LCST #24 pitching, A Stanford remains at 2nd.
+B4 ~ Ground Out/LCST 4 - NCWL 2 / 2 Outs ~ B{A Stanford steals 3rd}X ~ G Balogh grounds out, second baseman LCST #16 to first baseman LCST #23, A Stanford scores.
+B4 ~ Strikeout/3 Outs ~ BBBCFS ~ R Johnson strikes out swinging, LCST #24 pitching.
+T5 ~ Walk ~ BBBB ~ walks, N Fujishiro pitching.
+T5 ~ Single/LCST 5 - NCWL 2 ~ {steals 2nd}CX ~ LCST #22 singles on a hard ground ball to right fielder J Grissinger, scores.
+T5 ~ Walk ~ {LCST #22 advances to 2nd on defensive indifference}BBFBB ~ LCST #19 walks, N Fujishiro pitching, LCST #22 remains at 2nd.
+T5 ~ Walk ~ {LCST #22 steals 3rd}{LCST #19 steals 2nd}CBCBBB ~ LCST #16 walks, N Fujishiro pitching, LCST #22 remains at 3rd, LCST #19 remains at 2nd.
+T5 ~ Single/LCST 6 - NCWL 2 ~ BX ~ singles on a hard ground ball to right fielder J Grissinger, LCST #22 scores, LCST #19 advances to 3rd, LCST #16 advances to 2nd.
+T5 ~ Walk/LCST 7 - NCWL 2 ~ BBBB ~ walks, N Fujishiro pitching, LCST #19 scores, LCST #16 advances to 3rd, advances to 2nd.
+T5 ~ Inning Ended/LCST 8 - NCWL 2 / 3 Outs ~ BB{LCST #16 scores on steal of home} ~ Half-inning ended by scorekeeper.
+B5 ~ Error ~ CX ~ B Currier hits a ground ball and reaches on an error by shortstop.
+B5 ~ Walk ~ B{B Currier advances to 2nd on wild pitch}CF{B Currier steals 3rd}BBFFB ~ J Grissinger walks, pitching, B Currier remains at 3rd.
+B5 ~ Walk/LCST 8 - NCWL 3 / 1 Out ~ {J Grissinger steals 2nd}{B Currier scores on steal of home}{J Grissinger caught stealing 3rd}{third baseman LCST #22 to shortstop to third baseman Unknown Player to shortstop}BBBB ~ C Ponsford walks, pitching.
+B5 ~ Ground Out/2 Outs ~ X ~ N Fujishiro grounds out to first baseman LCST #9, C Ponsford advances to 2nd.
+B5 ~ Ground Out/3 Outs ~ BB{C Ponsford advances to 3rd on passed ball}X ~ N Koletsos grounds out, pitcher to first baseman LCST #9.
+T6 ~ Double ~ X ~ LCST #9 doubles on a hard ground ball to left fielder J Grissinger.
+T6 ~ Single/LCST 9 - NCWL 3 ~ X ~ LCST #23 singles on a ground ball to second baseman B Osterberg, LCST #9 scores.
+T6 ~ Fly Out/1 Out ~ P1X ~ LCST #44 flies out to center fielder C Ponsford, LCST #23 remains at 1st.
+T6 ~ Walk ~ {LCST #23 steals 2nd}C{LCST #23 advances to 3rd on passed ball}BBBB ~ LCST #82 walks, N Fujishiro pitching, LCST #23 remains at 3rd.
+T6 ~ Single/LCST 10 - NCWL 3 ~ {LCST #82 steals 2nd}BBX ~ singles on a line drive to right fielder B Currier, advances to 2nd on the throw, LCST #23 scores, LCST #82 advances to 3rd.
+T6 ~ Hit By Pitch ~ FB ~ LCST #22 is hit by pitch, N Fujishiro pitching, LCST #82 remains at 3rd, remains at 2nd.
+T6 ~ Strikeout/2 Outs ~ CBCBC ~ LCST #19 strikes out looking, N Fujishiro pitching, LCST #82 remains at 3rd, remains at 2nd, LCST #22 remains at 1st.
+T6 ~ Fly Out/3 Outs ~ BBX ~ LCST #16 flies out to left fielder J Grissinger.
+B6 ~ Strikeout/1 Out ~ CBFS ~ L Mercuriali strikes out swinging, LCST #22 pitching.
+B6 ~ Single ~ BCX ~ B Osterberg singles on a ground ball to center fielder.
+B6 ~ Single ~ X ~ H Nichols singles on a fly ball to right fielder LCST #19, B Osterberg advances to 2nd.
+B6 ~ Single/2 Outs ~ X ~ A Stanford singles on a ground ball, second baseman to shortstop, H Nichols out advancing to 2nd, B Osterberg advances to 3rd.
+B6 ~ Strikeout/LCST 10 - NCWL 4 / 3 Outs ~ {B Osterberg scores on steal of home}{A Stanford steals 2nd}FS{A Stanford advances to 3rd on passed ball}BS ~ A Kasak strikes out swinging, LCST #22 pitching.
+T7 ~ at bat ~  ~ 

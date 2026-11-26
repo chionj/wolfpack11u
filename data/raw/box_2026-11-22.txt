@@ -1,0 +1,52 @@
+Sun Nov 22, 12:00 PM - 2:00 PM PT FINAL 10 - 4 La Costa Riptide 11U NC Wolfpack 11U LCST NCWL 1	2	3	4	5	6 0	4	0	0	4	2 1	0	0	1	1	1 R	H	E 10	10	2 4	4	0
+La Costa Riptide 11U
+LCST #24 #24 (3B, 1B, P) 1 0 0 0 0 0
+#22 (3B) 1 1 1 1 1 0
+LCST #22 #22 (SS, 3B, P) 3 1 2 2 0 0
+LCST #19 #19 (P, C, RF) 3 1 0 0 1 1
+LCST #16 #16 (2B) 2 2 1 0 2 0
+#19 2 1 2 2 0 0
+#2 (P) 1 1 0 1 2 1
+LCST #9 #9 (1B) 3 2 2 0 0 1
+LCST #23 #23 (1B, LF, P, 1B) 3 1 2 2 0 0
+LCST #44 #44 (P, 3B) 3 0 0 0 0 1
+LCST #82 #82 (2B) 2 0 0 0 1 1
+TEAM 24 10 10 8 7 5
+2B: #19, LCST #22, LCST #23, LCST #9
+TB: #19 3, LCST #22 3, LCST #23 3, LCST #9 3, #22 1, LCST #16 1
+HBP: #19, LCST #22, LCST #24
+SB: LCST #16 4, #19, #22, LCST #19, LCST #82, LCST #22, LCST #23
+E: LCST #19
+LCST #19 #19 0.0 0 0 0 1 0
+LCST #44 #44 1.0 0 0 0 0 1
+LCST #23 #23 1.0 0 0 0 1 1
+LCST #24 #24 1.0 0 1 1 1 2
+#2 1.0 0 1 0 2 0
+LCST #22 #22 1.0 3 1 1 0 2
+TEAM 6.0 4 4 2 6 8
+WP: #2
+Pitches-Strikes: LCST #24 19-8, #2 19-9, LCST #23 12-7, LCST #22 12-9, LCST #44 10-6, LCST #19 2-0
+Batters Faced: LCST #22 5, #2 5, LCST #24 4, LCST #23 4, LCST #44 3, LCST #19 1
+NC Wolfpack 11U
+A Stanford #7 (CF, P, SS) 1 1 1 0 2 0
+A Kasak #3 (1B) 2 1 0 0 1 2
+G Balogh #17 (P, C) 2 0 0 1 0 1
+R Johnson #27 (3B) 2 0 1 1 0 1
+B Currier #13 (C, LF, RF) 2 1 0 0 0 1
+J Grissinger #44 (RF, LF, RF, LF) 1 0 0 0 1 0
+C Ponsford #22 (LF, CF) 1 0 0 0 1 1
+N Fujishiro #18 (SS, P) 2 0 0 0 0 0
+N Koletsos #11 (2B) 2 0 0 0 0 0
+L Mercuriali #14 (C, 1B) 2 0 0 0 0 2
+B Osterberg #15 (RF, 2B) 1 1 1 0 1 0
+H Nichols #66 (2B) 2 0 1 0 0 0
+TEAM 20 4 4 2 6 8
+TB: A Stanford 1, B Osterberg 1, H Nichols 1, R Johnson 1
+SB: A Stanford 3, B Currier 2, A Kasak, B Osterberg, J Grissinger
+CS: J Grissinger
+G Balogh #17 2.0 4 4 4 2 1
+A Stanford #7 2.0 1 0 0 0 3
+N Fujishiro #18 1.0 5 6 6 5 1
+TEAM 5.0 10 10 10 7 5
+Pitches-Strikes: N Fujishiro 46-16, G Balogh 37-19, A Stanford 29-17
+Batters Faced: N Fujishiro 14, G Balogh 12, A Stanford 8
