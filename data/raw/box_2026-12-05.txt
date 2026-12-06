@@ -1,0 +1,54 @@
+Sat Dec 5, 11:40 AM - 1:25 PM PT FINAL 8 - 12 NC Wolfpack 11U Sox 11U NCWL SX11 1	2	3	4	5 2	0	3	0	3 1	1	0	10	X R	H	E 8	9	3 12	8	2
+NC Wolfpack 11U
+A Stanford #7 (CF, P) 2 1 1 0 0 0
+C Davis #23 (SS) 2 1 1 0 0 0
+G Balogh #33 (C) 1 2 1 0 1 0
+G Nebo #1 (LF) 2 2 1 2 1 1
+R Lovati #87 (P, CF) 2 1 2 1 0 0
+N Fujishiro #18 (P) 1 0 0 0 0 1
+A Kasak #3 (1B) 2 0 0 0 0 2
+G Chionis #6 (1B) 1 1 1 1 0 0
+F Lane #9 (3B) 2 0 1 2 1 0
+J Sanford #29 (RF) 2 0 0 0 0 0
+B Currier #13 0 0 0 0 1 0
+N Koletsos #11 (2B) 2 0 0 0 0 0
+B Osterberg #15 (2B) 1 0 1 1 0 0
+J Grissinger #44 (RF) 3 0 0 0 0 2
+TEAM 23 8 9 7 4 6
+HR: G Nebo
+TB: G Nebo 4, R Lovati 2, A Stanford 1, B Osterberg 1, C Davis 1, F Lane 1, G Chionis 1, G Balogh 1
+HBP: A Stanford, C Davis, G Balogh
+SB: G Balogh 3, G Nebo, R Lovati
+E: C Davis 2, A Kasak
+N Fujishiro #18 3.0 1 2 0 3 4
+R Lovati #87 0.0 3 5 4 1 0
+A Stanford #7 1.0 4 5 5 3 1
+TEAM 4.0 8 12 5 7 5
+WP: N Fujishiro 2
+Pitches-Strikes: N Fujishiro 61-29, A Stanford 40-19, R Lovati 18-9
+Batters Faced: N Fujishiro 15, A Stanford 9, R Lovati 5
+Sox 11U
+SOX #10 #10 (CF, P) 2 2 1 0 1 1
+SOX #23 #23 (2B) 3 0 0 0 0 1
+SOX #19 #19 (1B, P) 3 1 1 5 0 0
+SOX #17 #17 (SS) 1 1 1 0 2 0
+SOX #3 #3 (RF) 3 1 2 0 0 1
+SOX #24 #24 (C) 2 1 1 3 0 0
+SOX #2 #2 (LF, 1B) 2 2 0 0 0 0
+SOX #17 #17 (P) 1 1 0 0 1 0
+SOX #13 #13 (P) 1 1 1 0 1 0
+SOX #11 #11 (3B) 1 1 0 2 1 0
+SOX #9 #9 2 1 1 2 0 1
+SOX #7 #7 1 0 0 0 1 1
+TEAM 22 12 8 12 7 5
+HR: SOX #19, SOX #24
+TB: SOX #19 4, SOX #24 4, SOX #3 2, SOX #13 1, SOX #10 1, SOX #17 1, SOX #9 1
+E: SOX #3, SOX #23
+SOX #13 #13 2.2 6 5 5 1 3
+SOX #19 #19 1.1 1 0 0 0 1
+SOX #10 #10 0.1 1 3 2 3 1
+SOX #17 #17 0.2 1 0 0 0 1
+TEAM 5.0 9 8 7 4 6
+WP: SOX #19
+Pitches-Strikes: SOX #13 64-42, SOX #10 28-11, SOX #19 13-9, SOX #17 4-4
+Batters Faced: SOX #13 17, SOX #10 6, SOX #19 5, SOX #17 2

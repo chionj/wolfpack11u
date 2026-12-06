@@ -1,0 +1,46 @@
+Sat Dec 5, 4:00 PM - 5:45 PM PT FINAL 18 - 0 11U (OG) - San Diego Hawks NC Wolfpack 11U 11(G NCWL 1	2	3 9	1	8 0	0	0 R	H	E 18	9	0 0	0	5
+11U (OG) - San Diego Hawks
+HAWKS #7 #7 (SS) 1 2 1 0 2 0
+HAWKS #1 #1 (P) 1 2 1 1 2 0
+HAWKS #22 #22 (3B) 3 2 2 2 0 0
+HAWKS #5 #5 (1B) 2 2 1 2 1 0
+HAWKS #26 #26 (RF, 1B) 3 2 0 0 0 1
+HAWKS #8 #8 (LF, 3B) 2 2 1 1 0 0
+HAWKS #9 #9 (C) 3 2 2 1 0 0
+HAWKS #66 #66 (P) 3 0 0 1 0 2
+HAWKS #44 #44 (CF, RF) 3 1 1 3 0 0
+HAWKS #2 #2 (2B) 2 1 0 0 1 0
+HAWKS #23 #23 (SS) 0 2 0 0 2 0
+TEAM 23 18 9 11 8 3
+2B: HAWKS #44
+TB: HAWKS #9 2, HAWKS #44 2, HAWKS #22 2, HAWKS #5 1, HAWKS #1 1, HAWKS #7 1, HAWKS #8 1
+HBP: HAWKS #8
+SB: HAWKS #44 2, HAWKS #5, HAWKS #7, HAWKS #8
+HAWKS #1 #1 2.0 0 0 0 0 3
+HAWKS #66 #66 1.0 0 0 0 3 0
+TEAM 3.0 0 0 0 3 3
+WP: HAWKS #66
+Pitches-Strikes: HAWKS #1 23-16, HAWKS #66 22-8
+Batters Faced: HAWKS #1 7, HAWKS #66 5
+NC Wolfpack 11U
+A Stanford #7 (CF) 1 0 0 0 1 0
+G Nebo #1 (LF, P, 3B) 2 0 0 0 0 0
+G Balogh #33 (P, LF) 0 0 0 0 0 0
+C Davis #23 1 0 0 0 0 0
+N Fujishiro #18 (SS) 1 0 0 0 0 1
+F Lane #9 (3B, SS) 1 0 0 0 0 1
+A Kasak #3 (1B) 1 0 0 0 0 1
+G Chionis #6 (RF, 1B) 0 0 0 0 1 0
+R Lovati #87 (C) 0 0 0 0 1 0
+B Osterberg #15 (2B) 1 0 0 0 0 0
+TEAM 8 0 0 0 3 3
+HBP: G Balogh
+SB: A Stanford, G Balogh
+E: B Osterberg 2, A Kasak, J Grissinger, N Fujishiro
+G Balogh #33 (L) 0.2 2 9 3 4 0
+G Nebo #1 1.1 2 1 0 2 2
+J Sanford #29 1.0 5 8 4 2 1
+TEAM 3.0 9 18 7 8 3
+WP: G Nebo 2, G Balogh
+Pitches-Strikes: J Sanford 40-18, G Balogh 39-17, G Nebo 35-17
+Batters Faced: J Sanford 12, G Balogh 11, G Nebo 9

@@ -1,0 +1,60 @@
+T1 ~ Hit By Pitch ~ FCBB ~ A Stanford is hit by pitch, SOX #13 pitching.
+T1 ~ Hit By Pitch ~ P1B ~ C Davis is hit by pitch, SOX #13 pitching, A Stanford advances to 2nd.
+T1 ~ Single ~ BX ~ G Balogh singles on a line drive to right fielder SOX #3, A Stanford advances to 3rd, C Davis advances to 2nd.
+T1 ~ Strikeout/1 Out ~ BBFBCFS ~ G Nebo strikes out swinging, SOX #13 pitching, A Stanford remains at 3rd, C Davis remains at 2nd, G Balogh remains at 1st.
+T1 ~ Single/NCWL 1 - SX11 0 ~ CCFBFX ~ R Lovati singles on a ground ball to third baseman SOX #11, A Stanford scores, C Davis advances to 3rd, G Balogh advances to 2nd.
+T1 ~ Strikeout/2 Outs ~ SSC ~ A Kasak strikes out looking, SOX #13 pitching, C Davis remains at 3rd, G Balogh remains at 2nd, R Lovati remains at 1st.
+T1 ~ Walk/NCWL 2 - SX11 0 ~ BSBCFBB ~ F Lane walks, SOX #13 pitching, C Davis scores, G Balogh advances to 3rd, R Lovati advances to 2nd.
+T1 ~ Ground Out/3 Outs ~ BCSFX ~ J Sanford grounds out to third baseman SOX #11.
+B1 ~ Walk ~ BBBB ~ SOX #10 walks, N Fujishiro pitching.
+B1 ~ Strikeout/1 Out ~ BCFB{SOX #10 advances to 2nd on defensive indifference}P2BS ~ SOX #23 strikes out swinging, N Fujishiro pitching, SOX #10 remains at 2nd.
+B1 ~ Ground Out/NCWL 2 - SX11 1 / 2 Outs ~ BS{SOX #10 advances to 3rd on passed ball}X ~ SOX #19 grounds out to pitcher N Fujishiro, SOX #10 scores.
+B1 ~ Walk ~ BBBSB ~ SOX #17 walks, N Fujishiro pitching.
+B1 ~ Dropped 3rd Strike ~ BBBCFS ~ SOX #3 reaches on dropped 3rd strike (passed ball), SOX #17 advances to 3rd on error by first baseman A Kasak.
+B1 ~ Ground Out/3 Outs ~ S{SOX #3 advances to 2nd on defensive indifference}BSX ~ SOX #24 grounds out to pitcher N Fujishiro.
+T2 ~ Ground Out/1 Out ~ BCSBX ~ N Koletsos grounds out to third baseman SOX #11.
+T2 ~ Ground Out/2 Outs ~ X ~ J Grissinger grounds out to third baseman SOX #11.
+T2 ~ Ground Out/3 Outs ~ X ~ A Stanford grounds out to pitcher SOX #13.
+B2 ~ Error ~ BBSSX ~ SOX #2 hits a ground ball and reaches on an error by shortstop C Davis.
+B2 ~ Fly Out/1 Out ~ BBBX ~ SOX #17 flies out to shortstop C Davis, SOX #2 remains at 1st.
+B2 ~ Single ~ B{SOX #2 advances to 2nd on passed ball}BX ~ SOX #13 singles on a ground ball to left fielder G Nebo, SOX #2 advances to 3rd.
+B2 ~ Ground Out/NCWL 2 - SX11 2 / 2 Outs ~ P1BSBS{SOX #13 advances to 2nd on passed ball}X ~ SOX #11 grounds out to shortstop C Davis, SOX #2 scores, SOX #13 advances to 3rd.
+B2 ~ Strikeout/3 Outs ~ SCBS ~ SOX #9 strikes out swinging, N Fujishiro pitching.
+T3 ~ Single/1 Out ~ CBCX ~ C Davis singles on a line drive to right fielder SOX #3, C Davis out advancing to 2nd.
+T3 ~ Hit By Pitch ~ BCB ~ G Balogh is hit by pitch, SOX #13 pitching.
+T3 ~ Home Run/NCWL 4 - SX11 2 ~ CC{G Balogh steals 2nd}X ~ G Nebo homers on a line drive to center field, G Balogh scores.
+T3 ~ Single ~ BFX ~ R Lovati singles on a ground ball to third baseman SOX #11.
+T3 ~ Strikeout/2 Outs ~ B{R Lovati steals 2nd}BSCBS ~ A Kasak strikes out swinging, SOX #13 pitching, R Lovati remains at 2nd.
+T3 ~ Single/NCWL 5 - SX11 2 ~ SFX ~ F Lane singles on a line drive to center fielder SOX #10, R Lovati scores.
+T3 ~ Error ~ BX ~ J Sanford hits a fly ball and reaches on an error by right fielder SOX #3, F Lane advances to 2nd.
+T3 ~ Ground Out/3 Outs ~ FX ~ N Koletsos grounds out to pitcher SOX #19.
+B3 ~ Walk ~ BBBB ~ SOX #7 walks, N Fujishiro pitching.
+B3 ~ Strikeout/1 Out ~ CSC ~ SOX #10 strikes out looking, N Fujishiro pitching, SOX #7 remains at 1st.
+B3 ~ Line Out/2 Outs ~ FX ~ SOX #23 lines out to third baseman F Lane, SOX #7 remains at 1st.
+B3 ~ Ground Out/3 Outs ~ B{SOX #7 advances to 2nd on wild pitch}B{SOX #7 advances to 3rd on wild pitch}X ~ SOX #19 grounds out to second baseman N Koletsos.
+T4 ~ Strikeout/1 Out ~ FFBC ~ J Grissinger strikes out looking, SOX #19 pitching.
+T4 ~ Single ~ BCX ~ A Stanford singles on a line drive to center fielder SOX #10.
+T4 ~ Double Play/3 Outs ~ B{A Stanford advances to 2nd on wild pitch}X ~ C Davis lines into a double play to center fielder SOX #10, A Stanford out advancing to 2nd.
+B4 ~ Single ~ BX ~ SOX #17 singles on a line drive to left fielder G Nebo.
+B4 ~ Single ~ B{SOX #17 advances to 2nd on passed ball}X ~ SOX #3 singles on a ground ball to center fielder A Stanford, SOX #3 advances to 2nd on the throw, SOX #17 advances to 3rd.
+B4 ~ Home Run/NCWL 5 - SX11 5 ~ BFBFBX ~ SOX #24 homers on a fly ball to center field, SOX #17 scores, SOX #3 scores.
+B4 ~ Error ~ CCX ~ SOX #2 hits a ground ball and reaches on an error by shortstop C Davis.
+B4 ~ Walk ~ BSBBB ~ SOX #17 walks, R Lovati pitching, SOX #2 advances to 2nd.
+B4 ~ Walk ~ CBBBB ~ SOX #13 walks, A Stanford pitching, SOX #2 advances to 3rd, SOX #17 advances to 2nd.
+B4 ~ Walk/NCWL 5 - SX11 6 ~ BFBSFBB ~ SOX #11 walks, A Stanford pitching, SOX #2 scores, SOX #17 advances to 3rd, SOX #13 advances to 2nd.
+B4 ~ Single/NCWL 5 - SX11 8 ~ SSBBBX ~ SOX #9 singles on a line drive to left fielder G Nebo, SOX #13 scores, SOX #17 scores, SOX #11 advances to 2nd.
+B4 ~ Strikeout/1 Out ~ CSC ~ SOX #7 strikes out looking, A Stanford pitching, SOX #11 remains at 2nd, SOX #9 remains at 1st.
+B4 ~ Single ~ BX ~ SOX #10 singles on a line drive to right fielder J Sanford, SOX #11 advances to 3rd, SOX #9 advances to 2nd.
+B4 ~ Fly Out/2 Outs ~ FFBFX ~ SOX #23 flies out to left fielder G Nebo, SOX #11 remains at 3rd, SOX #9 remains at 2nd, SOX #10 remains at 1st.
+B4 ~ Home Run/NCWL 5 - SX11 12 ~ BBX ~ SOX #19 homers on a fly ball to left field, SOX #11 scores, SOX #9 scores, SOX #10 scores.
+B4 ~ Walk ~ SBBBB ~ SOX #17 walks, A Stanford pitching.
+B4 ~ Single/3 Outs ~ B{SOX #17 advances to 2nd on defensive indifference}BCX ~ SOX #3 singles on a fly ball to left fielder G Nebo, SOX #17 out advancing to home.
+T5 ~ Walk ~ BBBFB ~ G Balogh walks, SOX #10 pitching.
+T5 ~ Walk ~ P1BB{G Balogh steals 2nd}B{G Balogh advances to 3rd on passed ball}FB ~ G Nebo walks, SOX #10 pitching, G Balogh remains at 3rd.
+T5 ~ Strikeout/NCWL 6 - SX11 12 / 1 Out ~ {Lineup changed: N Fujishiro in for batter R Lovati}B{G Nebo steals 2nd}{G Balogh scores on steal of home}BFCS ~ N Fujishiro strikes out swinging, SOX #10 pitching, G Nebo remains at 2nd.
+T5 ~ Single/NCWL 7 - SX11 12 ~ BFFBFX ~ G Chionis singles on a line drive to center fielder, G Nebo scores.
+T5 ~ Error ~ BX ~ F Lane hits a ground ball and reaches on an error by second baseman SOX #23, G Chionis advances to 2nd.
+T5 ~ Walk ~ BFBBB ~ B Currier walks, SOX #10 pitching, G Chionis advances to 3rd, F Lane advances to 2nd.
+T5 ~ Single/NCWL 8 - SX11 12 / 2 Outs ~ {Lineup changed: B Osterberg in for batter N Koletsos}X ~ B Osterberg singles on a line drive, center fielder to second baseman SOX #23, B Currier out advancing to 2nd, G Chionis scores, F Lane advances to 3rd.
+T5 ~ Strikeout/3 Outs ~ {B Osterberg advances to 2nd on defensive indifference}FCS ~ J Grissinger strikes out swinging, SOX #17 pitching.
+B5 ~ SOX #24 at bat ~  ~ 

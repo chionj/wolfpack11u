@@ -1,0 +1,45 @@
+T1 ~ Walk ~ FCFBBBB ~ HAWKS #7 walks, G Balogh pitching.
+T1 ~ Walk ~ B{HAWKS #7 steals 2nd}BBCB ~ HAWKS #1 walks, G Balogh pitching, HAWKS #7 remains at 2nd.
+T1 ~ Single/11(G 1 - NCWL 0 ~ X ~ HAWKS #22 singles on a fly ball to right fielder G Chionis, HAWKS #7 scores on the throw, HAWKS #1 advances to 3rd, HAWKS #22 advances to 2nd on the throw.
+T1 ~ Ground Out/11(G 3 - NCWL 0 / 1 Out ~ B{HAWKS #1 scores on wild pitch}{HAWKS #22 advances to 3rd on the same pitch}CX ~ HAWKS #5 grounds out to first baseman A Kasak, HAWKS #22 scores.
+T1 ~ Error ~ SBSX ~ HAWKS #26 hits a ground ball and reaches on an error by second baseman B Osterberg.
+T1 ~ Single ~ B{HAWKS #26 advances to 2nd on passed ball}X ~ HAWKS #8 singles on a ground ball to third baseman F Lane, HAWKS #26 held up at 2nd.
+T1 ~ Error/11(G 4 - NCWL 0 ~ X ~ HAWKS #9 hits a ground ball and reaches on an error by second baseman B Osterberg, HAWKS #26 scores, HAWKS #8 advances to 3rd, HAWKS #9 advances to 2nd on the same error.
+T1 ~ Ground Out/11(G 5 - NCWL 0 / 2 Outs ~ BX ~ HAWKS #66 grounds out, third baseman F Lane to first baseman A Kasak, HAWKS #8 scores, HAWKS #9 advances to 3rd.
+T1 ~ Error/11(G 6 - NCWL 0 ~ SBFB{HAWKS #9 scores on passed ball}X ~ HAWKS #44 hits a fly ball and reaches on an error by first baseman A Kasak.
+T1 ~ Walk ~ B{HAWKS #44 steals 2nd}B{HAWKS #44 steals 3rd}BB ~ HAWKS #2 walks, G Balogh pitching, HAWKS #44 remains at 3rd.
+T1 ~ Walk ~ BBCBB ~ HAWKS #23 walks, G Balogh pitching, HAWKS #44 remains at 3rd, HAWKS #2 advances to 2nd.
+T1 ~ Walk/11(G 7 - NCWL 0 ~ BB{HAWKS #44 scores on wild pitch}BCB ~ HAWKS #7 walks, G Nebo pitching, HAWKS #2 advances to 3rd, HAWKS #23 advances to 2nd.
+T1 ~ Walk/11(G 8 - NCWL 0 ~ CBBBB ~ HAWKS #1 walks, G Nebo pitching, HAWKS #2 scores, HAWKS #23 advances to 3rd, HAWKS #7 advances to 2nd.
+T1 ~ Ground Out/11(G 9 - NCWL 0 / 3 Outs ~ {Balk by pitcher G Nebo}{HAWKS #23 scores}{HAWKS #7 advances to 3rd}{HAWKS #1 advances to 2nd}FBBX ~ HAWKS #22 grounds out, pitcher G Nebo to first baseman A Kasak.
+B1 ~ Fly Out/1 Out ~ BX ~ A Stanford flies out to catcher HAWKS #9.
+B1 ~ Ground Out/2 Outs ~ X ~ G Nebo grounds out, third baseman HAWKS #22 to first baseman HAWKS #5.
+B1 ~ Hit By Pitch ~ BBSB ~ G Balogh is hit by pitch, HAWKS #1 pitching.
+B1 ~ Ground Out/3 Outs ~ C{G Balogh steals 2nd}BP2CX ~ C Davis grounds out, shortstop HAWKS #7 to first baseman HAWKS #5.
+T2 ~ Single ~ FFBX ~ HAWKS #5 singles on a ground ball to second baseman B Osterberg.
+T2 ~ Strikeout/1 Out ~ B{HAWKS #5 steals 2nd}CSS ~ HAWKS #26 strikes out swinging, G Nebo pitching, HAWKS #5 remains at 2nd.
+T2 ~ Error/11(G 10 - NCWL 0 ~ BCX ~ HAWKS #8 hits a hard ground ball and reaches on an error by shortstop N Fujishiro, HAWKS #5 scores.
+T2 ~ Single ~ B{HAWKS #8 steals 2nd}X ~ HAWKS #9 singles on a fly ball to right fielder G Chionis, HAWKS #8 advances to 3rd.
+T2 ~ Strikeout/2 Outs ~ BBBCFC ~ HAWKS #66 strikes out looking, G Nebo pitching, HAWKS #8 remains at 3rd, HAWKS #9 remains at 1st.
+T2 ~ Ground Out/3 Outs ~ B{HAWKS #9 advances to 2nd on wild pitch}X ~ HAWKS #44 grounds out to first baseman A Kasak.
+B2 ~ Strikeout/1 Out ~ SCS ~ N Fujishiro strikes out swinging, HAWKS #1 pitching.
+B2 ~ Strikeout/2 Outs ~ BSBSFS ~ F Lane strikes out swinging, HAWKS #1 pitching.
+B2 ~ Strikeout/3 Outs ~ CFC ~ A Kasak strikes out looking, HAWKS #1 pitching.
+T3 ~ Ground Out/1 Out ~ {Lineup changed: G Nebo in at pitcher}FBX ~ HAWKS #2 grounds out to first baseman G Chionis.
+T3 ~ Walk ~ FBBBB ~ HAWKS #23 walks, J Sanford pitching.
+T3 ~ Single ~ CBX ~ HAWKS #7 singles on a line drive to left fielder G Balogh, HAWKS #23 advances to 2nd.
+T3 ~ Single ~ X ~ HAWKS #1 singles on a line drive to center fielder A Stanford, HAWKS #23 advances to 3rd, HAWKS #7 advances to 2nd.
+T3 ~ Single/11(G 11 - NCWL 0 ~ BBX ~ HAWKS #22 singles on a hard ground ball to left fielder G Balogh, HAWKS #23 scores, HAWKS #7 advances to 3rd, HAWKS #1 advances to 2nd.
+T3 ~ Walk/11(G 12 - NCWL 0 ~ BCBBB ~ HAWKS #5 walks, J Sanford pitching, HAWKS #7 scores, HAWKS #1 advances to 3rd, HAWKS #22 advances to 2nd.
+T3 ~ Error/11(G 13 - NCWL 0 ~ BX ~ HAWKS #26 hits a fly ball and reaches on an error by right fielder J Grissinger, HAWKS #1 scores, HAWKS #22 advances to 3rd, HAWKS #5 advances to 2nd.
+T3 ~ Hit By Pitch/11(G 14 - NCWL 0 ~ FCBBB ~ HAWKS #8 is hit by pitch, J Sanford pitching, HAWKS #22 scores, HAWKS #5 advances to 3rd, HAWKS #26 advances to 2nd.
+T3 ~ Single/11(G 15 - NCWL 0 ~ BX ~ HAWKS #9 singles on a ground ball to first baseman G Chionis, HAWKS #5 scores, HAWKS #26 advances to 3rd, HAWKS #8 advances to 2nd.
+T3 ~ Strikeout/2 Outs ~ BBBCCC ~ HAWKS #66 strikes out looking, J Sanford pitching, HAWKS #26 remains at 3rd, HAWKS #8 remains at 2nd, HAWKS #9 remains at 1st.
+T3 ~ Double/11(G 18 - NCWL 0 ~ X ~ HAWKS #44 doubles on a line drive to center fielder A Stanford, HAWKS #9 scores on the throw, HAWKS #26 scores, HAWKS #8 scores.
+T3 ~ Ground Out/3 Outs ~ BBCX ~ HAWKS #2 grounds out, second baseman N Koletsos to first baseman G Chionis.
+B3 ~ Walk ~ BBBB ~ G Chionis walks, HAWKS #66 pitching.
+B3 ~ Walk ~ SB{G Chionis advances to 2nd on wild pitch}BBB ~ R Lovati walks, HAWKS #66 pitching, G Chionis remains at 2nd.
+B3 ~ Double Play/2 Outs ~ FFBFX ~ B Osterberg grounds into a double play, shortstop HAWKS #23 to first baseman HAWKS #26, R Lovati out advancing to 2nd, G Chionis advances to 3rd.
+B3 ~ Walk ~ BBBB ~ A Stanford walks, HAWKS #66 pitching, G Chionis remains at 3rd.
+B3 ~ Line Out/3 Outs ~ {A Stanford steals 2nd}CCBX ~ G Nebo lines out to first baseman HAWKS #26.
+T4 ~ HAWKS #23 at bat ~  ~ 
