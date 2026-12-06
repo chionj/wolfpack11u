@@ -9,6 +9,7 @@ Every GameChanger box score and play-by-play for NC Wolfpack 11U, fall 2026, in 
 | `build_db.py` | Rebuilds `wolfpack.db` from `raw/` |
 | `parse_gc.py` | Reads the GameChanger text: batters, pitchers, pitch codes, runners, outs |
 | `anonymize.py` | Removes kids' names from a new pull before it is saved here |
+| `build_options.py` | Refreshes the data in `options.html` (Chart Options) from `wolfpack.db` and the report in `index.html` |
 
 **Names.** This repo is public, so no child's full name is stored. Our players appear as first initial and
 last name (`G Nebo`), the same as on the report. Opposing players appear only as team code and jersey number (`AZBC #21`).
@@ -60,4 +61,6 @@ WHERE batting_team='us' AND complete=1 AND (on_2b IS NOT NULL OR on_3b IS NOT NU
 1. Pull the game's box score and play-by-play into `data/incoming/` (full names are fine there; that folder is never committed).
 2. `python3 anonymize.py incoming/`: writes name-free copies into `raw/`.
 3. Add the game id to `GAMES` in `parse_gc.py`, its GameChanger event id to `GC_EVENTS` in `build_db.py` and, for a new opponent, a code to `OPP_CODES` in `anonymize.py`.
-4. `python3 build_db.py`, then commit `raw/` and `wolfpack.db`.
+4. `python3 build_db.py`.
+5. After `index.html` has the new game, `python3 build_options.py` so the Chart Options page has it too.
+6. Commit `raw/`, `wolfpack.db`, `index.html` and `options.html`.
