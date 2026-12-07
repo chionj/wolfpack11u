@@ -1,0 +1,45 @@
+T1 ~ Single ~ CX ~ A Stanford singles on a line drive to center fielder SNMR #23.
+T1 ~ Double/NCWL 1 - SNMR 0 ~ X ~ G Balogh doubles on a line drive to left fielder SNMR #52, A Stanford scores.
+T1 ~ Ground Out/1 Out ~ FX ~ C Davis grounds out to shortstop SNMR #51, G Balogh advances to 3rd.
+T1 ~ Walk/NCWL 2 - SNMR 0 ~ SBCFFFFB{G Balogh scores on wild pitch}BB ~ G Nebo walks, SNMR #00 pitching.
+T1 ~ Walk ~ P1FP1FFB{G Nebo steals 2nd}BFBP2FP2B ~ R Lovati walks, SNMR #00 pitching, G Nebo remains at 2nd.
+T1 ~ Walk/NCWL 3 - SNMR 0 ~ {G Nebo advances to 3rd on passed ball}{G Nebo scores on steal of home}{R Lovati steals 3rd}BCBBB ~ F Lane walks, SNMR #00 pitching, R Lovati remains at 3rd.
+T1 ~ Single/NCWL 4 - SNMR 0 / 2 Outs ~ FP3{R Lovati scores on error by third baseman SNMR #27}{F Lane advances to 2nd on the same error}FX ~ B Osterberg singles on a hard ground ball to center fielder SNMR #23, F Lane out advancing to home.
+T1 ~ Runner Out/3 Outs ~ {B Osterberg caught stealing 3rd, third baseman SNMR #27} ~ Half-inning ended by out on the base paths.
+B1 ~ Strikeout/1 Out ~ SBBSBC ~ SNMR #52 strikes out looking, N Fujishiro pitching.
+B1 ~ Dropped 3rd Strike ~ FBSS ~ SNMR #17 reaches on dropped 3rd strike (wild pitch).
+B1 ~ Strikeout/2 Outs ~ B{SNMR #17 advances to 2nd on wild pitch}FSBS ~ SNMR #50 strikes out swinging, N Fujishiro pitching, SNMR #17 remains at 2nd.
+B1 ~ Strikeout/3 Outs ~ FFC ~ SNMR #00 strikes out looking, N Fujishiro pitching.
+T2 ~ Dropped 3rd Strike ~ BSCS ~ B Currier reaches on dropped 3rd strike (wild pitch).
+T2 ~ Line Out/1 Out ~ B{B Currier advances to 2nd on passed ball}FX ~ J Grissinger lines out to third baseman SNMR #27, B Currier remains at 2nd.
+T2 ~ Single ~ P2X ~ G Chionis singles on a hard ground ball to center fielder SNMR #23, B Currier advances to 3rd.
+T2 ~ Double/NCWL 6 - SNMR 0 ~ B{G Chionis advances to 2nd on defensive indifference}X ~ A Stanford doubles on a fly ball to left fielder, A Stanford advances to 3rd on the throw, B Currier scores, G Chionis scores.
+T2 ~ Triple/NCWL 7 - SNMR 0 ~ BFX ~ G Balogh triples on a hard ground ball to left fielder, A Stanford scores.
+T2 ~ Double/NCWL 8 - SNMR 0 ~ BBX ~ C Davis doubles on a line drive to right fielder SNMR #17, G Balogh scores.
+T2 ~ Single/NCWL 9 - SNMR 0 ~ B{Balk by pitcher SNMR #23}{C Davis advances to 3rd}BCCX ~ G Nebo singles on a fly ball to left fielder, G Nebo advances to 2nd on the throw, C Davis scores.
+T2 ~ Strikeout/2 Outs ~ B{G Nebo steals 3rd}CBBCC ~ R Lovati strikes out looking, SNMR #23 pitching, G Nebo remains at 3rd.
+T2 ~ Strikeout/NCWL 10 - SNMR 0 / 3 Outs ~ BCB{G Nebo scores on steal of home}CC ~ F Lane strikes out looking, SNMR #23 pitching.
+B2 ~ Walk ~ BFBBSB ~ SNMR #27 walks, N Fujishiro pitching.
+B2 ~ Single ~ BX ~ SNMR #5 singles on a fly ball to right fielder G Balogh, SNMR #27 advances to 2nd.
+B2 ~ Ground Out/1 Out ~ FBFBX ~ SNMR #7 grounds out to first baseman G Chionis, SNMR #27 advances to 3rd, SNMR #5 advances to 2nd.
+B2 ~ Single/NCWL 10 - SNMR 1 ~ FFX ~ SNMR #51 singles on a fly ball to right fielder G Balogh, SNMR #27 scores, SNMR #5 advances to 3rd.
+B2 ~ Strikeout/2 Outs ~ C{SNMR #51 advances to 2nd on defensive indifference}BBBCS ~ SNMR #23 strikes out swinging, N Fujishiro pitching, SNMR #5 remains at 3rd, SNMR #51 remains at 2nd.
+B2 ~ Strikeout/NCWL 10 - SNMR 2 / 3 Outs ~ CS{SNMR #5 scores on passed ball}FBFBS ~ SNMR #11 strikes out swinging, N Fujishiro pitching.
+T3 ~ Ground Out/1 Out ~ BX ~ B Osterberg grounds out to shortstop SNMR #51.
+T3 ~ Walk ~ {Lineup changed: N Fujishiro in for batter B Currier}BBFCBB ~ N Fujishiro walks, SNMR #23 pitching.
+T3 ~ Ground Out/2 Outs ~ B{N Fujishiro advances to 2nd on wild pitch}X ~ J Grissinger grounds out to second baseman SNMR #13, N Fujishiro advances to 3rd.
+T3 ~ Strikeout/3 Outs ~ CCBBBC ~ G Chionis strikes out looking, SNMR #23 pitching.
+B3 ~ Ground Out/1 Out ~ FX ~ SNMR #19 grounds out to second baseman B Osterberg.
+B3 ~ Walk ~ BBFBB ~ SNMR #13 walks, C Davis pitching.
+B3 ~ Dropped 3rd Strike/2 Outs ~ CB{SNMR #13 advances to 2nd on wild pitch}BP2CS ~ SNMR #52 out at first on dropped 3rd strike, SNMR #13 advances to 3rd.
+B3 ~ Walk/NCWL 10 - SNMR 3 ~ BB{SNMR #13 scores on passed ball}BFB ~ SNMR #17 walks, C Davis pitching.
+B3 ~ Dropped 3rd Strike/3 Outs ~ CCFS ~ SNMR #50 out at first on dropped 3rd strike.
+T4 ~ Fly Out/1 Out ~ BBBX ~ A Stanford flies out in foul territory to first baseman SNMR #11.
+T4 ~ Double ~ CBFFFBX ~ G Balogh doubles on a fly ball to center fielder.
+T4 ~ Strikeout/2 Outs ~ BB{G Balogh steals 3rd}BSCS ~ C Davis strikes out swinging, SNMR #23 pitching, G Balogh remains at 3rd.
+T4 ~ Walk ~ BBBCB ~ G Nebo walks, SNMR #23 pitching, G Balogh remains at 3rd.
+T4 ~ Ground Out/3 Outs ~ C{G Nebo advances to 2nd on defensive indifference}BBX ~ R Lovati grounds out to second baseman SNMR #13.
+B4 ~ Fly Out/1 Out ~ FX ~ SNMR #00 flies out to second baseman N Koletsos.
+B4 ~ Single ~ BX ~ SNMR #27 singles on a fly ball to right fielder G Balogh.
+B4 ~ Double Play/3 Outs ~ FFFX ~ SNMR #5 flies into a double play to second baseman N Koletsos, SNMR #27 out advancing to 1st.
+T5 ~ F Lane at bat ~  ~

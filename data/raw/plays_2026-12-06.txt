@@ -1,0 +1,54 @@
+T1 ~ Walk ~ BBSSBFB ~ A Stanford walks, BMBR #5 pitching.
+T1 ~ Ground Out/NCWL 1 - 5TBM 0 / 1 Out ~ {A Stanford steals 2nd}BB{A Stanford advances to 3rd on wild pitch}X ~ G Balogh grounds out to third baseman BMBR #51, A Stanford scores.
+T1 ~ Fly Out/2 Outs ~ FX ~ C Davis flies out in foul territory to first baseman.
+T1 ~ Strikeout/3 Outs ~ SBFBBS ~ G Nebo strikes out swinging, BMBR #5 pitching.
+B1 ~ Dropped 3rd Strike ~ CSBS ~ BMBR #44 reaches on dropped 3rd strike (passed ball).
+B1 ~ Fly Out/1 Out ~ {Courtesy runner BMBR #13 in for BMBR #44}FX ~ BMBR #51 flies out to right fielder J Grissinger, BMBR #13 remains at 1st.
+B1 ~ Ground Out/2 Outs ~ C{BMBR #13 advances to 2nd on passed ball}FX ~ BMBR #10 grounds out to shortstop G Nebo, BMBR #13 advances to 3rd.
+B1 ~ Ground Out/3 Outs ~ CCX ~ BMBR #5 grounds out to pitcher C Davis.
+T2 ~ Walk ~ CBBBCB ~ R Lovati walks, BMBR #5 pitching.
+T2 ~ Ground Out/1 Out ~ P1X ~ F Lane grounds out to shortstop, R Lovati advances to 2nd.
+T2 ~ Walk ~ P2B{R Lovati advances to 3rd on passed ball}FBBB ~ B Osterberg walks, BMBR #5 pitching, R Lovati remains at 3rd.
+T2 ~ Fly Out/2 Outs ~ S{B Osterberg advances to 2nd on defensive indifference}BFX ~ B Currier flies out to second baseman BMBR #10, R Lovati remains at 3rd, B Osterberg remains at 2nd.
+T2 ~ Ground Out/3 Outs ~ CFX ~ J Grissinger grounds out to second baseman BMBR #10.
+B2 ~ Ground Out/1 Out ~ BSSFBX ~ BMBR #24 grounds out to third baseman F Lane.
+B2 ~ Hit By Pitch ~ SB ~ BMBR #99 is hit by pitch, C Davis pitching.
+B2 ~ Strikeout/2 Outs ~ BS{BMBR #99 steals 2nd}B{BMBR #99 advances to 3rd on passed ball}CS ~ BMBR #34 strikes out swinging, C Davis pitching, BMBR #99 remains at 3rd.
+B2 ~ Strikeout/3 Outs ~ CCS ~ BMBR #3 strikes out swinging, C Davis pitching.
+T3 ~ Walk ~ BBCBB ~ G Chionis walks, BMBR #5 pitching.
+T3 ~ Double/NCWL 2 - 5TBM 0 ~ B{G Chionis advances to 2nd on wild pitch}FBCP2B{G Chionis advances to 3rd on wild pitch}FX ~ A Stanford doubles on a line drive to left fielder BMBR #13, G Chionis scores.
+T3 ~ Fly Out/1 Out ~ B{A Stanford steals 3rd}BX ~ G Balogh flies out to center fielder BMBR #3, A Stanford remains at 3rd.
+T3 ~ Double/NCWL 3 - 5TBM 0 ~ BX ~ C Davis doubles on a line drive to left fielder, A Stanford scores.
+T3 ~ Walk ~ B{C Davis steals 3rd}BBCB ~ G Nebo walks, BMBR #51 pitching, C Davis remains at 3rd.
+T3 ~ Strikeout/2 Outs ~ FC{G Nebo advances to 2nd on defensive indifference}BBC ~ R Lovati strikes out looking, BMBR #51 pitching, C Davis remains at 3rd, G Nebo remains at 2nd.
+T3 ~ Walk ~ BSFBBB ~ F Lane walks, BMBR #51 pitching, C Davis remains at 3rd, G Nebo remains at 2nd.
+T3 ~ Hit By Pitch/NCWL 4 - 5TBM 0 ~ {C Davis scores on passed ball}{G Nebo advances to 3rd on the same pitch}{F Lane advances to 2nd on defensive indifference}BCFB ~ B Osterberg is hit by pitch, BMBR #51 pitching, G Nebo remains at 3rd, F Lane remains at 2nd.
+T3 ~ Strikeout/3 Outs ~ CCFS ~ B Currier strikes out swinging, BMBR #51 pitching.
+B3 ~ Strikeout/1 Out ~ CBCFS ~ BMBR #13 strikes out swinging, C Davis pitching.
+B3 ~ Single ~ BFSX ~ BMBR #44 singles on a hard ground ball to center fielder A Stanford.
+B3 ~ Walk ~ BBB{BMBR #44 advances to 2nd on wild pitch}SB ~ BMBR #51 walks, C Davis pitching, BMBR #44 remains at 2nd.
+B3 ~ Hit By Pitch/NCWL 4 - 5TBM 1 ~ {BMBR #44 steals 3rd}{BMBR #44 scores on error by catcher R Lovati}{BMBR #51 advances to 2nd on the same error}CB ~ BMBR #10 is hit by pitch, C Davis pitching, BMBR #51 remains at 2nd.
+B3 ~ Strikeout/2 Outs ~ BCBB{BMBR #51 advances to 3rd on passed ball}{BMBR #10 advances to 2nd on the same pitch}SFC ~ BMBR #5 strikes out looking, C Davis pitching, BMBR #51 remains at 3rd, BMBR #10 remains at 2nd.
+B3 ~ Single/NCWL 4 - 5TBM 2 ~ X ~ BMBR #24 singles on a fly ball to second baseman N Koletsos, BMBR #51 scores, BMBR #10 advances to 3rd.
+B3 ~ Strikeout/3 Outs ~ C{BMBR #24 advances to 2nd on defensive indifference}SFBC ~ BMBR #99 strikes out looking, C Davis pitching.
+T4 ~ Strikeout/1 Out ~ CSBS ~ J Grissinger strikes out swinging, BMBR #51 pitching.
+T4 ~ Single ~ SX ~ G Chionis singles on a ground ball to left fielder.
+T4 ~ Fly Out/2 Outs ~ P1B{G Chionis steals 2nd}X ~ A Stanford flies out to second baseman BMBR #10, G Chionis remains at 2nd.
+T4 ~ Strikeout/3 Outs ~ BCSB{G Chionis advances to 3rd on defensive indifference}S ~ G Balogh strikes out swinging, BMBR #51 pitching.
+B4 ~ Walk ~ BBBCFB ~ BMBR #34 walks, N Fujishiro pitching.
+B4 ~ Strikeout/1 Out ~ BB{BMBR #34 advances to 2nd on defensive indifference}CCBC ~ BMBR #3 strikes out looking, N Fujishiro pitching, BMBR #34 remains at 2nd.
+B4 ~ Strikeout/2 Outs ~ BSFC ~ BMBR #13 strikes out looking, N Fujishiro pitching, BMBR #34 remains at 2nd.
+B4 ~ Strikeout/3 Outs ~ FCBS ~ BMBR #44 strikes out swinging, N Fujishiro pitching.
+T5 ~ Double ~ X ~ C Davis doubles on a line drive to right fielder BMBR #24.
+T5 ~ Strikeout/1 Out ~ CFB{C Davis advances to 3rd on passed ball}BS ~ G Nebo strikes out swinging, BMBR #51 pitching, C Davis remains at 3rd.
+T5 ~ Ground Out/NCWL 5 - 5TBM 2 / 2 Outs ~ FFFBBX ~ R Lovati grounds out to second baseman BMBR #10, C Davis scores.
+T5 ~ Walk ~ BBSBB ~ F Lane walks, BMBR #51 pitching.
+T5 ~ Ground Out/3 Outs ~ B{F Lane steals 2nd}CX ~ B Osterberg grounds out to shortstop BMBR #34.
+B5 ~ Single ~ BX ~ BMBR #51 singles on a fly ball to center fielder A Stanford.
+B5 ~ Walk ~ B{BMBR #51 steals 2nd}BBB ~ BMBR #10 walks, N Fujishiro pitching, BMBR #51 remains at 2nd.
+B5 ~ Strikeout/1 Out ~ BCCS ~ BMBR #5 strikes out swinging, A Stanford pitching, BMBR #51 remains at 2nd, BMBR #10 remains at 1st.
+B5 ~ Single/NCWL 5 - 5TBM 4 ~ SX ~ BMBR #24 singles on a line drive to left fielder G Balogh, BMBR #51 scores, BMBR #10 scores on error by left fielder G Balogh, BMBR #24 advances to 2nd on the same error.
+B5 ~ Walk ~ B{BMBR #24 advances to 3rd on wild pitch}BBCB ~ BMBR #99 walks, A Stanford pitching, BMBR #24 remains at 3rd.
+B5 ~ Fly Out/2 Outs ~ C{BMBR #99 advances to 2nd on defensive indifference}CBBX ~ BMBR #34 flies out to first baseman A Kasak, BMBR #24 remains at 3rd, BMBR #99 remains at 2nd.
+B5 ~ Ground Out/3 Outs ~ BFX ~ BMBR #3 grounds out to pitcher A Stanford.
+T6 ~ B Currier at bat ~  ~

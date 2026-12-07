@@ -2,7 +2,7 @@ import re, json, itertools, sys, os
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'raw')
 from collections import defaultdict, Counter
 
-GAMES = ['2026-08-30','2026-09-13','2026-09-20','2026-09-27','2026-10-04','2026-10-18','2026-10-25','2026-10-25b','2026-11-07','2026-11-07b','2026-11-08','2026-11-22','2026-12-05','2026-12-05b']
+GAMES = ['2026-08-30','2026-09-13','2026-09-20','2026-09-27','2026-10-04','2026-10-18','2026-10-25','2026-10-25b','2026-11-07','2026-11-07b','2026-11-08','2026-11-22','2026-12-05','2026-12-05b','2026-12-06','2026-12-06b']
 POS = {'pitcher':'P','catcher':'C','first baseman':'1B','second baseman':'2B','third baseman':'3B','shortstop':'SS',
        'left fielder':'LF','center fielder':'CF','right fielder':'RF','left field':'LF','center field':'CF','right field':'RF'}
 POSRE = '|'.join(sorted(POS, key=len, reverse=True))
@@ -224,6 +224,14 @@ def assign_pitchers(pas, box, team_def, side):
         # tie-break: incomplete PAs follow
         if best is None or err < best[0]: best = (err, asg)
     err, asg = best
+    if err:  # a pitcher never named in the play text: try stints in box order by batters faced
+        asg2, k, used = [], 0, 0
+        for pa in seq:
+            while is_bf(pa) and k < len(names) - 1 and used >= BF.get(names[k], 0): k += 1; used = 0
+            asg2.append(names[k]); used += is_bf(pa)
+        cnt = Counter(asg2[j] for j in range(len(seq)) if is_bf(seq[j]))
+        e2 = sum(abs(cnt.get(n, 0) - BF.get(n, 0)) for n in names)
+        if e2 < err: err, asg = e2, asg2
     for pa, n in zip(seq, asg): pa['pitcher'] = n
     return err
 
