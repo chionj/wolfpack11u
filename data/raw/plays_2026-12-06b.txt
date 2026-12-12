@@ -5,7 +5,7 @@ T1 ~ Walk/NCWL 2 - SNMR 0 ~ SBCFFFFB{G Balogh scores on wild pitch}BB ~ G Nebo w
 T1 ~ Walk ~ P1FP1FFB{G Nebo steals 2nd}BFBP2FP2B ~ R Lovati walks, SNMR #00 pitching, G Nebo remains at 2nd.
 T1 ~ Walk/NCWL 3 - SNMR 0 ~ {G Nebo advances to 3rd on passed ball}{G Nebo scores on steal of home}{R Lovati steals 3rd}BCBBB ~ F Lane walks, SNMR #00 pitching, R Lovati remains at 3rd.
 T1 ~ Single/NCWL 4 - SNMR 0 / 2 Outs ~ FP3{R Lovati scores on error by third baseman SNMR #27}{F Lane advances to 2nd on the same error}FX ~ B Osterberg singles on a hard ground ball to center fielder SNMR #23, F Lane out advancing to home.
-T1 ~ Runner Out/3 Outs ~ {B Osterberg caught stealing 3rd, third baseman SNMR #27} ~ Half-inning ended by out on the base paths.
+T1 ~ Runner Out/3 Outs ~ {B Osterberg caught stealing 3rd}{third baseman SNMR #27} ~ Half-inning ended by out on the base paths.
 B1 ~ Strikeout/1 Out ~ SBBSBC ~ SNMR #52 strikes out looking, N Fujishiro pitching.
 B1 ~ Dropped 3rd Strike ~ FBSS ~ SNMR #17 reaches on dropped 3rd strike (wild pitch).
 B1 ~ Strikeout/2 Outs ~ B{SNMR #17 advances to 2nd on wild pitch}FSBS ~ SNMR #50 strikes out swinging, N Fujishiro pitching, SNMR #17 remains at 2nd.

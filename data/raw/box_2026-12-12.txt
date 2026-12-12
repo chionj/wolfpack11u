@@ -1,0 +1,47 @@
+Sat Dec 12 FINAL NCWL MVPH 1	2	3 1	4	0 8	1	11 R	H	E 5	4	5 20	11	1 NC Wolfpack 11U MVP HUSTLE LUNA (CBAD) 11U
+NC Wolfpack 11U
+B Osterberg #15 (2B, RF) 1 1 0 0 1 0
+G Chionis #6 (1B) 2 1 2 2 0 0
+G Balogh #33 (C) 2 0 0 0 0 0
+G Nebo #1 (CF, 3B) 2 0 1 0 0 0
+F Lane #9 (3B, P) 2 0 0 0 0 1
+A Kasak #3 (RF) 0 0 0 0 1 0
+J Sanford (P, CF) 1 1 0 0 0 0
+N Fujishiro #18 (P, SS) 0 1 0 0 1 0
+J Macias (SS) 1 1 1 1 0 0
+C Ponsford #22 (LF) 1 0 0 0 0 0
+TEAM 12 5 4 3 3 1
+3B: G Nebo
+TB: G Nebo 3, G Chionis 2, J Macias 1
+SB: G Chionis 3, N Fujishiro
+E: A Kasak, B Osterberg, G Chionis, H Nichols
+N Fujishiro #18 0.2 3 8 2 5 0
+J Sanford 1.2 7 10 7 0 1
+F Lane #9 0.2 1 2 0 2 0
+TEAM 3.0 11 20 9 7 1
+WP: J Sanford 3, N Fujishiro 3, F Lane
+HBP: J Sanford
+Pitches-Strikes: J Sanford 49-30, N Fujishiro 49-19, F Lane 19-9
+Batters Faced: J Sanford 15, N Fujishiro 11, F Lane 5
+MVP HUSTLE LUNA (CBAD) 11U
+MVPH player 3 1 2 3 1 0
+MVPH #24 #24 3 3 2 3 0 0
+MVPH #18 #18 (P) 3 1 1 0 0 0
+MVPH #13 #13 2 2 1 0 1 1
+MVPH #22 #22 (P) 3 2 1 1 0 0
+MVPH #27 #27 1 2 0 0 1 0
+MVPH #12 #12 2 2 1 2 1 0
+MVPH #10 #10 3 2 1 2 0 0
+MVPH #9 #9 1 3 0 0 2 0
+MVPH #23 #23 2 2 2 3 1 0
+TEAM 23 20 11 14 7 1
+2B: MVPH #22, MVPH #10
+HR: MVPH #23, MVPH #24
+TB: MVPH #23 5, MVPH #24 5, MVPH #22 2, MVPH #10 2, MVPH player 2, MVPH #18 1, MVPH #12 1, MVPH #13 1
+HBP: MVPH #27
+SB: MVPH #18 2, MVPH #12, MVPH #13, MVPH #9, MVPH player
+MVPH #18 #18 2.0 4 5 5 3 1
+MVPH #22 #22 1.0 0 0 0 0 0
+TEAM 3.0 4 5 5 3 1
+Pitches-Strikes: MVPH #18 38-20, MVPH #22 4-3
+Batters Faced: MVPH #18 12, MVPH #22 3

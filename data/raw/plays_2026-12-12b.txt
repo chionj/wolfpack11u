@@ -1,0 +1,52 @@
+T1 ~ Line Out/1 Out ~ CBBSX ~ B Osterberg lines out to pitcher TBTS #10.
+T1 ~ Strikeout/2 Outs ~ CBBCC ~ G Chionis strikes out looking, TBTS #10 pitching.
+T1 ~ Triple ~ BSX ~ G Balogh triples on a fly ball to right fielder.
+T1 ~ Strikeout/3 Outs ~ SSBC ~ G Nebo strikes out looking, TBTS #10 pitching.
+B1 ~ Line Out/1 Out ~ BSX ~ TBTS #9 lines out to third baseman F Lane.
+B1 ~ Walk ~ BBBB ~ TBTS #10 walks, G Balogh pitching.
+B1 ~ Single/NCWL 0 - TBTS 1 ~ {Courtesy runner TBTS #9 in for TBTS #10}P1B{TBTS #9 steals 2nd}X ~ TBTS #4 singles on a hard ground ball to left fielder C Ponsford, TBTS #9 scores, TBTS #4 advances to 2nd on the throw.
+B1 ~ Fly Out/2 Outs ~ BCSX ~ TBTS #12 flies out to right fielder G Chionis, TBTS #4 advances to 3rd after tagging up.
+B1 ~ Ground Out/NCWL 0 - TBTS 2 / 3 Outs ~ BBB{TBTS #4 scores on passed ball}CX ~ TBTS #3 grounds out to pitcher G Balogh.
+T2 ~ Single ~ FBBFX ~ F Lane singles on a hard ground ball to left fielder.
+T2 ~ Strikeout/1 Out ~ B{F Lane steals 2nd}BSBFP2C ~ A Kasak strikes out looking, TBTS #10 pitching, F Lane remains at 2nd.
+T2 ~ Ground Out/2 Outs ~ BBFCX ~ N Fujishiro grounds out to first baseman, F Lane advances to 3rd.
+T2 ~ Dropped 3rd Strike/NCWL 1 - TBTS 2 ~ CCS ~ B Currier reaches on dropped 3rd strike (passed ball), F Lane scores.
+T2 ~ Error ~ {Courtesy runner N Fujishiro in for B Currier}BBB{N Fujishiro steals 2nd}X ~ L Mercuriali hits a ground ball and reaches on an error by pitcher TBTS #10, N Fujishiro advances to 3rd.
+T2 ~ Ground Out/NCWL 2 - TBTS 2 / 3 Outs ~ {L Mercuriali steals 2nd}{N Fujishiro scores on steal of home}BCX ~ J Macias grounds out to second baseman.
+B2 ~ Fly Out/1 Out ~ X ~ TBTS #7 flies out to left fielder C Ponsford.
+B2 ~ Hit By Pitch ~ B ~ TBTS #22 is hit by pitch, G Balogh pitching.
+B2 ~ Walk ~ {Courtesy runner TBTS #7 in for TBTS #22}BB{TBTS #7 advances to 2nd on wild pitch}CP2P2BB ~ TBTS #2 walks, G Balogh pitching, TBTS #7 remains at 2nd.
+B2 ~ Single ~ X ~ TBTS #6 singles on a fly ball to center fielder G Nebo, TBTS #7 advances to 3rd, TBTS #2 advances to 2nd.
+B2 ~ Single/NCWL 2 - TBTS 3 ~ CBBBX ~ TBTS #17 singles on a line drive to right fielder G Chionis, TBTS #7 scores, TBTS #2 advances to 3rd, TBTS #6 advances to 2nd.
+B2 ~ Walk/NCWL 2 - TBTS 4 ~ BBBCB ~ TBTS #9 walks, G Balogh pitching, TBTS #2 scores, TBTS #6 advances to 3rd, TBTS #17 advances to 2nd.
+B2 ~ Error/NCWL 2 - TBTS 6 ~ CB{TBTS #6 scores on wild pitch}{TBTS #17 advances to 3rd on the same pitch}{TBTS #9 advances to 2nd on the same pitch}BFX ~ TBTS #10 hits a ground ball and reaches on an error by second baseman B Osterberg, TBTS #17 scores, TBTS #9 advances to 3rd.
+B2 ~ Single/NCWL 2 - TBTS 8 ~ {Courtesy runner TBTS #7 in for TBTS #10}C{TBTS #9 scores on wild pitch}{TBTS #7 steals 2nd}CX ~ TBTS #4 singles on a ground ball to shortstop J Macias, TBTS #7 scores on the throw.
+B2 ~ Triple/NCWL 2 - TBTS 9 ~ B{TBTS #4 advances to 2nd on defensive indifference}BFX ~ TBTS #12 triples on a line drive to left fielder G Chionis, TBTS #4 scores.
+B2 ~ Ground Out/NCWL 2 - TBTS 10 / 2 Outs ~ BX ~ TBTS #3 grounds out to shortstop J Macias, TBTS #12 scores.
+B2 ~ Strikeout/3 Outs ~ BBFCC ~ TBTS #7 strikes out looking, G Nebo pitching.
+T3 ~ Single ~ BX ~ C Ponsford singles on a hard ground ball to left fielder.
+T3 ~ Hit By Pitch ~ P1B ~ H Nichols is hit by pitch, TBTS #7 pitching, C Ponsford advances to 2nd.
+T3 ~ Fly Out/1 Out ~ B{C Ponsford advances to 3rd on passed ball}{H Nichols advances to 2nd on the same pitch}FX ~ B Osterberg flies out to pitcher TBTS #7, C Ponsford remains at 3rd, H Nichols remains at 2nd.
+T3 ~ Walk/NCWL 4 - TBTS 10 ~ B{C Ponsford scores on passed ball}{H Nichols advances to 3rd on the same pitch}FB{H Nichols scores on passed ball}BCB ~ G Chionis walks, TBTS #7 pitching.
+T3 ~ Single ~ FX ~ G Balogh singles on a ground ball to left fielder, G Chionis advances to 2nd.
+T3 ~ Home Run/NCWL 7 - TBTS 10 ~ X ~ G Nebo hits an inside the park home run on a line drive to left fielder, G Chionis scores, G Balogh scores.
+T3 ~ Ground Out/2 Outs ~ SBSX ~ F Lane grounds out to third baseman.
+T3 ~ Walk ~ CBBFBB ~ A Kasak walks, TBTS #4 pitching.
+T3 ~ Walk ~ P1BP1B{A Kasak steals 2nd}SP2SBB ~ N Fujishiro walks, TBTS #4 pitching, A Kasak remains at 2nd.
+T3 ~ Strikeout/NCWL 8 - TBTS 10 / 3 Outs ~ {A Kasak advances to 3rd on defensive indifference}FB{N Fujishiro steals 2nd}{A Kasak scores on steal of home}SFS ~ B Currier strikes out swinging, TBTS #4 pitching.
+B3 ~ Ground Out/1 Out ~ X ~ TBTS #22 grounds out to second baseman H Nichols.
+B3 ~ Strikeout/2 Outs ~ FBSC ~ TBTS #2 strikes out looking, G Nebo pitching.
+B3 ~ Walk ~ SBBSBB ~ TBTS #6 walks, G Nebo pitching.
+B3 ~ Strikeout/3 Outs ~ BBCBFS ~ TBTS #17 strikes out swinging, G Nebo pitching.
+T4 ~ Walk ~ BBBB ~ L Mercuriali walks, TBTS #4 pitching.
+T4 ~ Fly Out/NCWL 9 - TBTS 10 / 1 Out ~ P1B{L Mercuriali steals 2nd}{L Mercuriali scores on error by shortstop}CX ~ J Macias flies out to first baseman.
+T4 ~ Walk ~ BBBCCFB ~ C Ponsford walks, TBTS #4 pitching.
+T4 ~ Strikeout/3 Outs ~ {C Ponsford picked off at 1st}{pitcher TBTS #4}CBSC ~ H Nichols strikes out looking, TBTS #4 pitching.
+B4 ~ Home Run/NCWL 9 - TBTS 11 ~ CCX ~ TBTS #9 hits an inside the park home run on a line drive to center fielder C Ponsford.
+B4 ~ Hit By Pitch ~ CB ~ TBTS #10 is hit by pitch, G Nebo pitching.
+B4 ~ Walk ~ {Courtesy runner TBTS #12 in for TBTS #10}SP1BB{TBTS #12 advances to 2nd on defensive indifference}BB ~ TBTS #4 walks, G Nebo pitching, TBTS #12 remains at 2nd.
+B4 ~ Strikeout/NCWL 9 - TBTS 12 / 1 Out ~ {Courtesy runner TBTS #17 in for TBTS #12}B{TBTS #17 advances to 3rd on wild pitch}{TBTS #4 advances to 2nd on the same pitch}CFB{TBTS #17 scores on wild pitch}{TBTS #4 advances to 3rd on the same pitch}S ~ TBTS #12 strikes out swinging, G Nebo pitching, TBTS #4 remains at 3rd.
+B4 ~ Ground Out/NCWL 9 - TBTS 13 / 2 Outs ~ BSX ~ TBTS #3 grounds out to pitcher G Nebo, TBTS #4 scores.
+B4 ~ Walk ~ BBBB ~ TBTS #7 walks, G Nebo pitching.
+B4 ~ Walk/NCWL 9 - TBTS 14 ~ B{TBTS #7 advances to 2nd on passed ball}CB{TBTS #7 advances to 3rd on passed ball}B{TBTS #7 scores on passed ball}B ~ TBTS #22 walks, G Nebo pitching.
+B4 ~ TBTS #2 at bat ~  ~

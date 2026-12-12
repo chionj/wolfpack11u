@@ -9,12 +9,16 @@ Every GameChanger box score and play-by-play for NC Wolfpack 11U, fall 2026, in 
 | `build_db.py` | Rebuilds `wolfpack.db` from `raw/` |
 | `parse_gc.py` | Reads the GameChanger text: batters, pitchers, pitch codes, runners, outs |
 | `anonymize.py` | Removes kids' names from a new pull before it is saved here |
+| `analyze_gc.py` | Pitch-by-pitch numbers for the report's Pitch by Pitch tab (writes `gc.json`) |
+| `update_report.py` | Updates a copy of the report (`update_report.py report.html`) with new games from `raw/` |
+| `validate.py` | Checks every game's plays against its box score |
+| `gc_extract.js` | The page script that reads a GameChanger box score and play-by-play in the browser |
 | `build_options.py` | Refreshes the data in `options.html` (Chart Options) from `wolfpack.db` and the report in `index.html` |
 
 **Names.** This repo is public, so no child's full name is stored. Our players appear as first initial and
 last name (`G Nebo`), the same as on the report. Opposing players appear only as team code and jersey number (`AZBC #21`).
 
-**Coverage.** 16 games, Aug 30 – Dec 6, 2026: 886 plays and 3,222 pitches.
+**Coverage.** 18 games, Aug 30 – Dec 12, 2026: 985 plays and 3,577 pitches.
 Checked against GameChanger's box scores: every hitter's AB, H, BB and SO and every pitcher's batters faced match.
 Runs rebuilt from the plays match every final score except Oct 25 vs High Standards, where the scorer changed the score by hand
 (the plays show 11 runs for them, the line score 12).
@@ -61,6 +65,7 @@ WHERE batting_team='us' AND complete=1 AND (on_2b IS NOT NULL OR on_3b IS NOT NU
 1. Pull the game's box score and play-by-play into `data/incoming/` (full names are fine there; that folder is never committed).
 2. `python3 anonymize.py incoming/`: writes name-free copies into `raw/`.
 3. Add the game id to `GAMES` in `parse_gc.py`, its GameChanger event id to `GC_EVENTS` in `build_db.py` and, for a new opponent, a code to `OPP_CODES` in `anonymize.py`.
-4. `python3 build_db.py`.
-5. After `index.html` has the new game, `python3 build_options.py` so the Chart Options page has it too.
-6. Commit `raw/`, `wolfpack.db`, `index.html` and `options.html`.
+4. `python3 build_db.py` and `python3 validate.py`.
+5. `python3 analyze_gc.py && python3 update_report.py <report.html>`, then copy the report's body into `index.html`.
+6. After `index.html` has the new game, `python3 build_options.py` so the Chart Options page has it too.
+7. Commit `raw/`, `wolfpack.db`, `index.html` and `options.html`.

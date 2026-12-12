@@ -1,0 +1,47 @@
+T1 ~ Ground Out/1 Out ~ X ~ B Osterberg grounds out to shortstop.
+T1 ~ Single ~ BX ~ G Chionis singles on a hard ground ball to right fielder.
+T1 ~ Fly Out/2 Outs ~ S{G Chionis steals 2nd}X ~ G Balogh flies out to right fielder, G Chionis remains at 2nd.
+T1 ~ Triple/NCWL 1 - MVPH 0 ~ BFB{G Chionis steals 3rd}{G Chionis scores on steal of home}X ~ G Nebo triples on a line drive to right fielder.
+T1 ~ Strikeout/3 Outs ~ BCSS ~ F Lane strikes out swinging, MVPH #18 pitching.
+B1 ~ Single ~ BBX ~ MVPH player singles on a fly ball to right fielder A Kasak.
+B1 ~ Home Run/NCWL 1 - MVPH 2 ~ B{MVPH player advances to 2nd on defensive indifference}B{MVPH player advances to 3rd on wild pitch}CX ~ MVPH #24 hits an inside the park home run on a hard ground ball to right fielder A Kasak, MVPH player scores.
+B1 ~ Ground Out/1 Out ~ BX ~ MVPH #18 grounds out to pitcher N Fujishiro.
+B1 ~ Walk ~ CBBBFB ~ MVPH #13 walks, N Fujishiro pitching.
+B1 ~ Error ~ BX ~ MVPH #22 hits a ground ball and reaches on an error by second baseman B Osterberg, MVPH #13 advances to 2nd.
+B1 ~ Walk ~ BB{MVPH #13 advances to 3rd on wild pitch}{MVPH #22 advances to 2nd on the same pitch}FBB ~ MVPH #27 walks, N Fujishiro pitching, MVPH #13 remains at 3rd, MVPH #22 remains at 2nd.
+B1 ~ Walk/NCWL 1 - MVPH 3 ~ CCBBBFB ~ MVPH #12 walks, N Fujishiro pitching, MVPH #13 scores, MVPH #22 advances to 3rd, MVPH #27 advances to 2nd.
+B1 ~ Ground Out/NCWL 1 - MVPH 5 / 2 Outs ~ FBCBB{MVPH #22 scores on wild pitch}{MVPH #27 advances to 3rd on the same pitch}{MVPH #12 advances to 2nd on the same pitch}X ~ MVPH #10 grounds out to second baseman B Osterberg, MVPH #27 scores, MVPH #12 advances to 3rd.
+B1 ~ Walk ~ SBBBB ~ MVPH #9 walks, N Fujishiro pitching, MVPH #12 remains at 3rd.
+B1 ~ Home Run/NCWL 1 - MVPH 8 ~ FC{MVPH #9 steals 2nd}P3BX ~ MVPH #23 hits an inside the park home run on a line drive to left fielder C Ponsford, MVPH #12 scores, MVPH #9 scores.
+B1 ~ Walk ~ BBFBB ~ MVPH player walks, N Fujishiro pitching.
+B1 ~ Fly Out/3 Outs ~ FC{MVPH player steals 2nd}FBB{MVPH player advances to 3rd on wild pitch}BX ~ MVPH #24 flies out to right fielder A Kasak.
+T2 ~ Walk ~ BBBCB ~ A Kasak walks, MVPH #18 pitching.
+T2 ~ Fielder's Choice/1 Out ~ P1FX ~ J Sanford grounds into fielder's choice to third baseman, A Kasak out advancing to 2nd.
+T2 ~ Walk ~ B{J Sanford advances to 2nd on passed ball}BB{J Sanford advances to 3rd on passed ball}FSFB ~ N Fujishiro walks, MVPH #18 pitching, J Sanford remains at 3rd.
+T2 ~ Single/NCWL 3 - MVPH 8 ~ {N Fujishiro steals 2nd}X ~ J Macias singles on a ground ball, shortstop to first baseman, N Fujishiro scores on error by first baseman, J Macias advances to 2nd on the same error, J Sanford scores.
+T2 ~ Ground Out/2 Outs ~ BSX ~ C Ponsford grounds out to shortstop, J Macias advances to 3rd.
+T2 ~ Walk ~ BBBB ~ B Osterberg walks, MVPH #18 pitching, J Macias remains at 3rd.
+T2 ~ Single/NCWL 5 - MVPH 8 / 3 Outs ~ C{B Osterberg advances to 2nd on defensive indifference}BX ~ G Chionis singles on a ground ball, center fielder to second baseman, B Osterberg scores on the throw, G Chionis out advancing to 2nd, J Macias scores.
+B2 ~ Error ~ FBBX ~ MVPH #18 hits a ground ball and reaches on an error by first baseman G Chionis.
+B2 ~ Strikeout/1 Out ~ C{MVPH #18 steals 2nd}{Courtesy runner MVPH #24 in for MVPH #18}BFC ~ MVPH #13 strikes out looking, J Sanford pitching, MVPH #24 remains at 2nd.
+B2 ~ Ground Out/NCWL 5 - MVPH 9 / 2 Outs ~ {Balk by pitcher J Sanford}{MVPH #24 advances to 3rd}FFFBB{MVPH #24 scores on wild pitch}BX ~ MVPH #22 grounds out to second baseman B Osterberg.
+B2 ~ Line Out/3 Outs ~ BX ~ MVPH #27 lines out to second baseman B Osterberg.
+T3 ~ Fly Out/1 Out ~ X ~ G Balogh flies out, right fielder to pitcher MVPH #22.
+T3 ~ Fly Out/2 Outs ~ X ~ G Nebo flies out to second baseman.
+T3 ~ Ground Out/3 Outs ~ BX ~ F Lane grounds out to shortstop.
+B3 ~ Single ~ SSX ~ MVPH #12 singles on a fly ball to right fielder A Kasak.
+B3 ~ Double/NCWL 5 - MVPH 11 ~ S{MVPH #12 steals 2nd}X ~ MVPH #10 doubles on a ground ball to left fielder C Ponsford, MVPH #10 scores on error, MVPH #12 scores.
+B3 ~ Error ~ X ~ MVPH #9 hits a fly ball and reaches on an error by right fielder A Kasak.
+B3 ~ Single ~ B{MVPH #9 advances to 2nd on defensive indifference}X ~ MVPH #23 singles on a fly ball to right fielder A Kasak, MVPH #23 advances to 2nd on the throw, MVPH #9 advances to 3rd.
+B3 ~ Fly Out/NCWL 5 - MVPH 12 / 1 Out ~ BX ~ MVPH player flies out to center fielder G Nebo, MVPH #9 scores after tagging up, MVPH #23 advances to 3rd after tagging up.
+B3 ~ Single/NCWL 5 - MVPH 13 ~ FBX ~ MVPH #24 singles on a hard ground ball to center fielder G Nebo, MVPH #23 scores.
+B3 ~ Single/NCWL 5 - MVPH 14 ~ C{MVPH #24 advances to 2nd on defensive indifference}B{MVPH #24 advances to 3rd on wild pitch}B{MVPH #24 scores on passed ball}FBX ~ MVPH #18 singles on a fly ball to right fielder B Osterberg.
+B3 ~ Single ~ X ~ MVPH #13 singles on a ground ball to left fielder B Currier, MVPH #18 advances to 3rd.
+B3 ~ Double/NCWL 5 - MVPH 16 ~ B{MVPH #18 scores on steal of home}{MVPH #13 steals 2nd}X ~ MVPH #22 doubles on a line drive to right fielder B Osterberg, MVPH #13 scores.
+B3 ~ Hit By Pitch ~ BFB ~ MVPH #27 is hit by pitch, J Sanford pitching, MVPH #22 remains at 2nd.
+B3 ~ Ground Out/NCWL 5 - MVPH 18 / 2 Outs ~ B{MVPH #22 advances to 3rd on defensive indifference}{MVPH #27 advances to 2nd on defensive indifference}{Balk by pitcher F Lane}{MVPH #22 scores}{MVPH #27 advances to 3rd}X ~ MVPH #12 grounds out to shortstop N Fujishiro, MVPH #27 scores.
+B3 ~ Error ~ X ~ MVPH #10 hits a fly ball and reaches on an error by second baseman H Nichols.
+B3 ~ Walk ~ B{MVPH #10 advances to 2nd on wild pitch}SBSBB ~ MVPH #9 walks, F Lane pitching, MVPH #10 remains at 2nd.
+B3 ~ Walk ~ CFBFBB{MVPH #10 advances to 3rd on passed ball}{MVPH #9 advances to 2nd on the same pitch}B ~ MVPH #23 walks, F Lane pitching, MVPH #10 remains at 3rd, MVPH #9 remains at 2nd.
+B3 ~ Single/NCWL 5 - MVPH 20 / 3 Outs ~ CBX ~ MVPH player singles on a fly ball, left fielder B Currier to catcher G Balogh, MVPH #9 scores, MVPH #23 out advancing to home, MVPH #10 scores.
+T4 ~ A Kasak at bat ~  ~

@@ -2,7 +2,7 @@ import re, json, itertools, sys, os
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'raw')
 from collections import defaultdict, Counter
 
-GAMES = ['2026-08-30','2026-09-13','2026-09-20','2026-09-27','2026-10-04','2026-10-18','2026-10-25','2026-10-25b','2026-11-07','2026-11-07b','2026-11-08','2026-11-22','2026-12-05','2026-12-05b','2026-12-06','2026-12-06b']
+GAMES = ['2026-08-30','2026-09-13','2026-09-20','2026-09-27','2026-10-04','2026-10-18','2026-10-25','2026-10-25b','2026-11-07','2026-11-07b','2026-11-08','2026-11-22','2026-12-05','2026-12-05b','2026-12-06','2026-12-06b','2026-12-12','2026-12-12b']
 POS = {'pitcher':'P','catcher':'C','first baseman':'1B','second baseman':'2B','third baseman':'3B','shortstop':'SS',
        'left fielder':'LF','center fielder':'CF','right fielder':'RF','left field':'LF','center field':'CF','right field':'RF'}
 POSRE = '|'.join(sorted(POS, key=len, reverse=True))
@@ -51,7 +51,7 @@ def bb_type(desc, label):
     d = desc
     hard = 'hard ground ball' in d or 'hard line drive' in d
     for k, v in (('ground ball','GB'),('line drive','LD'),('pop fly','PU'),('fly ball','FB'),('bunt','BU')):
-        if 'on a ' + ('hard ' if hard and k in ('ground ball','line drive') else '') + k in d or 'hits a ' + k in d or 'on a ' + k in d:
+        if 'on a ' + ('hard ' if hard and k in ('ground ball','line drive') else '') + k in d or 'hits a ' + k in d or 'hits a hard ' + k in d or 'on a ' + k in d:
             return v, hard
     if re.search(r' grounds (out|into)', d): return 'GB', hard
     if re.search(r' flies (out|into)', d) or 'sacrifice fly' in d: return 'FB', hard
