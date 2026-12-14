@@ -16,9 +16,9 @@ Every GameChanger box score and play-by-play for NC Wolfpack 11U, fall 2026, in 
 | `build_options.py` | Refreshes the data in `options.html` (Chart Options) from `wolfpack.db` and the report in `index.html` |
 
 **Names.** This repo is public, so no child's full name is stored. Our players appear as first initial and
-last name (`G Nebo`), the same as on the report. Opposing players appear only as team code and jersey number (`AZBC #21`).
+last name (`G Nebo`), the same as on the report. Opposing players appear only as team code and jersey number (`AZBC #21`), or by lineup spot (`ZTSD b3`) when the opponent's roster has no numbers.
 
-**Coverage.** 18 games, Aug 30 – Dec 12, 2026: 985 plays and 3,577 pitches.
+**Coverage.** 19 games, Aug 30 – Dec 13, 2026: 1034 plays and 3,734 pitches.
 Checked against GameChanger's box scores: every hitter's AB, H, BB and SO and every pitcher's batters faced match.
 Runs rebuilt from the plays match every final score except Oct 25 vs High Standards, where the scorer changed the score by hand
 (the plays show 11 runs for them, the line score 12).

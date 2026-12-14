@@ -1,0 +1,49 @@
+T1 ~ Ground Out/1 Out ~ BX ~ A Stanford grounds out to pitcher ZTSD b8.
+T1 ~ Fly Out/2 Outs ~ X ~ C Davis flies out to center fielder ZTSD b2.
+T1 ~ Home Run/NCWL 1 - ZTSD 0 ~ BX ~ G Balogh homers on a fly ball to center field.
+T1 ~ Single ~ BX ~ G Nebo singles on a fly ball to left fielder ZTSD b7.
+T1 ~ Runner Out/3 Outs ~ P1C{G Nebo caught stealing 2nd}{shortstop ZTSD b1} ~ Half-inning ended by out on the base paths.
+B1 ~ Single ~ X ~ ZTSD b1 singles on a bunt to pitcher C Davis.
+B1 ~ Strikeout/1 Out ~ {ZTSD b1 steals 2nd}CFFB{ZTSD b1 advances to 3rd on passed ball}C ~ ZTSD b2 strikes out looking, C Davis pitching, ZTSD b1 remains at 3rd.
+B1 ~ Walk ~ BBBB ~ ZTSD b3 walks, C Davis pitching, ZTSD b1 remains at 3rd.
+B1 ~ Single/NCWL 1 - ZTSD 1 ~ C{ZTSD b3 advances to 2nd on defensive indifference}BX ~ ZTSD b4 singles on a line drive to left fielder G Chionis, ZTSD b4 advances to 2nd on the throw, ZTSD b1 scores, ZTSD b3 advances to 3rd.
+B1 ~ Strikeout/2 Outs ~ FCC ~ ZTSD b5 strikes out looking, C Davis pitching, ZTSD b3 remains at 3rd, ZTSD b4 remains at 2nd.
+B1 ~ Single/NCWL 1 - ZTSD 2 ~ X ~ ZTSD b6 singles on a line drive to shortstop J Macias, ZTSD b3 scores, ZTSD b4 advances to 3rd.
+B1 ~ Ground Out/3 Outs ~ B{ZTSD b6 advances to 2nd on defensive indifference}X ~ ZTSD b7 grounds out to second baseman B Osterberg.
+T2 ~ Ground Out/1 Out ~ BCBX ~ C Ponsford grounds out to shortstop ZTSD b1.
+T2 ~ Strikeout/2 Outs ~ CFC ~ G Chionis strikes out looking, ZTSD b8 pitching.
+T2 ~ Ground Out/3 Outs ~ FBBBCX ~ B Osterberg grounds out to second baseman ZTSD b3.
+B2 ~ Ground Out/1 Out ~ FX ~ ZTSD b8 grounds out to second baseman B Osterberg.
+B2 ~ Fly Out/2 Outs ~ FBBBX ~ ZTSD b9 flies out to center fielder A Stanford.
+B2 ~ Single ~ FBBBSX ~ ZTSD b10 singles on a ground ball to shortstop J Macias.
+B2 ~ Single/NCWL 1 - ZTSD 3 ~ C{ZTSD b10 steals 2nd}BBCX ~ ZTSD b11 singles on a fly ball to right fielder J Grissinger, ZTSD b10 scores, ZTSD b11 advances to 2nd on the throw.
+B2 ~ Ground Out/3 Outs ~ P2B{ZTSD b11 advances to 3rd on wild pitch}BBCX ~ ZTSD b1 grounds out to pitcher C Davis.
+T3 ~ Strikeout/1 Out ~ SSS ~ A Kasak strikes out swinging, ZTSD b8 pitching.
+T3 ~ Ground Out/2 Outs ~ BBBSFX ~ B Currier grounds out to pitcher ZTSD b8.
+T3 ~ Ground Out/3 Outs ~ X ~ J Grissinger bunts out to third baseman ZTSD b9.
+B3 ~ Double ~ SBBX ~ ZTSD b2 doubles on a fly ball to left fielder G Chionis.
+B3 ~ Fly Out/1 Out ~ BFFBFX ~ ZTSD b3 flies out to pitcher C Davis, ZTSD b2 remains at 2nd.
+B3 ~ Double/NCWL 1 - ZTSD 4 ~ C{ZTSD b2 steals 3rd}CX ~ ZTSD b4 doubles on a fly ball to left fielder G Chionis, ZTSD b2 scores.
+B3 ~ Ground Out/2 Outs ~ BX ~ ZTSD b5 grounds out to third baseman G Nebo, ZTSD b4 advances to 3rd.
+B3 ~ Single/NCWL 1 - ZTSD 5 ~ BCBX ~ ZTSD b6 singles on a fly ball to right fielder J Grissinger, ZTSD b4 scores.
+B3 ~ Walk ~ B{ZTSD b6 steals 2nd}B{Courtesy runner ZTSD b5 in for ZTSD b6}FCB{ZTSD b5 advances to 3rd on wild pitch}FB ~ ZTSD b7 walks, C Davis pitching, ZTSD b5 remains at 3rd.
+B3 ~ Fly Out/3 Outs ~ B{ZTSD b7 advances to 2nd on defensive indifference}CBFFP2X ~ ZTSD b8 flies out to first baseman A Kasak.
+T4 ~ Ground Out/1 Out ~ BBX ~ J Macias grounds out to third baseman ZTSD b9.
+T4 ~ Double ~ SX ~ A Stanford doubles on a fly ball to left fielder ZTSD b7.
+T4 ~ Single ~ X ~ C Davis singles on a ground ball to left fielder ZTSD b7, A Stanford advances to 3rd.
+T4 ~ Double/NCWL 3 - ZTSD 5 ~ {Courtesy runner J Macias in for C Davis}{A Stanford scores on steal of home}{J Macias steals 2nd}X ~ G Balogh doubles on a fly ball to left fielder ZTSD b7, J Macias scores.
+T4 ~ Walk ~ BBCBB ~ G Nebo walks, ZTSD b8 pitching, G Balogh remains at 2nd.
+T4 ~ Strikeout/2 Outs ~ CFP2S ~ C Ponsford strikes out swinging, ZTSD b8 pitching, G Balogh remains at 2nd, G Nebo remains at 1st.
+T4 ~ Walk ~ BBBB ~ G Chionis walks, ZTSD b8 pitching, G Balogh advances to 3rd, G Nebo advances to 2nd.
+T4 ~ Fielder's Choice/3 Outs ~ X ~ B Osterberg grounds into fielder's choice to second baseman ZTSD b3, G Balogh did not score, G Chionis out advancing to 2nd, G Nebo advances to 3rd.
+B4 ~ Single ~ X ~ ZTSD b9 singles on a hard ground ball to center fielder A Stanford.
+B4 ~ Strikeout/1 Out ~ CFP1S ~ ZTSD b10 strikes out swinging, C Davis pitching, ZTSD b9 remains at 1st.
+B4 ~ Fly Out/2 Outs ~ B{ZTSD b9 advances to 2nd on defensive indifference}SX ~ ZTSD b11 flies out to pitcher C Davis, ZTSD b9 remains at 2nd.
+B4 ~ Single ~ BX ~ ZTSD b1 singles on a bunt to third baseman G Balogh, ZTSD b9 advances to 3rd.
+B4 ~ Single/NCWL 3 - ZTSD 7 ~ B{ZTSD b1 advances to 2nd on defensive indifference}X ~ ZTSD b2 singles on a hard ground ball to center fielder A Stanford, ZTSD b1 scores, ZTSD b2 advances to 2nd on the throw, ZTSD b9 scores.
+B4 ~ Strikeout/3 Outs ~ CFFS ~ ZTSD b3 strikes out swinging, C Davis pitching.
+T5 ~ Strikeout/1 Out ~ FBFBS ~ L Mercuriali strikes out swinging, ZTSD b7 pitching.
+T5 ~ Strikeout/2 Outs ~ BSCS ~ B Currier strikes out swinging, ZTSD b7 pitching.
+T5 ~ Strikeout/3 Outs ~ CSS ~ J Grissinger strikes out swinging, ZTSD b7 pitching.
+B5 ~ Dropped 3rd Strike ~ SBBCS ~ ZTSD b4 reaches on dropped 3rd strike (wild pitch).
+B5 ~ ZTSD b5 at bat ~  ~

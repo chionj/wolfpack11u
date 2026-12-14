@@ -15,7 +15,7 @@ OPP_CODES = {  # short code per opponent, used in place of opposing players' nam
     'Sox 11U': 'SOX', 'OutKast Baseball Club 10U': 'OTKS', 'Carlsbad Crew - Stanford 11U': 'CRLS',
     'San Marcos Impact 11U': 'SNMR', '11U (OG) - San Diego Hawks': 'HAWKS', 'Owls 11u': 'OWLS',
     'High Standards 11U': 'HGHS', 'AZBC 2034 DF 11U': 'AZBC', 'Dynasty Baseball 11U Moody': 'DYNS', 'La Costa Riptide 11U': 'LCST',
-    '5T Bombers 11U': 'BMBR', 'MVP HUSTLE LUNA (CBAD) 11U': 'MVPH', 'TBT Socal Leonhardt 11U': 'TBTS',
+    '5T Bombers 11U': 'BMBR', 'MVP HUSTLE LUNA (CBAD) 11U': 'MVPH', 'TBT Socal Leonhardt 11U': 'TBTS', 'ZT SD 10U': 'ZTSD',
 }
 SPELLING = {'N Koletsou': 'N Koletsos'}  # roster spelling
 
@@ -31,9 +31,12 @@ def mapping(box_path, roster=()):
     m = {n: ours(n) for n in roster}  # whole-season roster: covers kids who only appear fielding
     for x in box[TEAM]['bat'] + box[TEAM]['pit']:
         m[x['name']] = ours(x['name'])
+    slot = 0
     for x in box[opp]['bat'] + box[opp]['pit']:
-        if x['name'] and not x['name'].startswith('#'):
-            m[x['name']] = f"{code} #{x['num']}" if x['num'] else f'{code} player'
+        if x['name'] and not x['name'].startswith('#') and x['name'] not in m:
+            slot += 1
+            # no jersey: name them by lineup order ("ZTSD b3"), so each kid stays distinct without a name
+            m[x['name']] = f"{code} #{x['num']}" if x['num'] else f'{code} b{slot}'
     return m
 
 def scrub(text, m):

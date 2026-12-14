@@ -1,0 +1,47 @@
+Sun Dec 13 FINAL NCWL ZTSD 1	2	3	4	5 1	0	0	2	0 2	1	2	2	0 R	H	E 3	5	0 7	11	0 NC Wolfpack 11U ZT SD 10U
+NC Wolfpack 11U
+A Stanford #7 (CF) 2 1 1 0 0 0
+C Davis #23 (P, 3B) 2 0 1 0 0 0
+G Balogh #33 (3B) 2 1 2 2 0 0
+G Nebo #1 (3B, SS) 1 0 1 0 1 0
+C Ponsford #22 (LF) 2 0 0 0 0 1
+G Chionis #6 (LF) 1 0 0 0 1 1
+B Osterberg #15 (2B) 2 0 0 0 0 0
+A Kasak #3 (1B) 1 0 0 0 0 1
+L Mercuriali #14 (1B) 1 0 0 0 0 1
+B Currier #13 (C) 2 0 0 0 0 1
+J Grissinger #44 (RF) 2 0 0 0 0 1
+J Macias (SS) 1 1 0 0 0 0
+TEAM 19 3 5 2 2 6
+2B: A Stanford, G Balogh
+HR: G Balogh
+TB: G Balogh 6, A Stanford 2, C Davis 1, G Nebo 1
+SB: A Stanford, J Macias
+CS: G Nebo
+C Davis #23 4.0 11 7 7 2 4
+N Fujishiro #18 0.0 0 0 0 0 1
+TEAM 4.0 11 7 7 2 5
+WP: C Davis 2, N Fujishiro
+Pitches-Strikes: C Davis 89-55, N Fujishiro 5-3
+Batters Faced: C Davis 25, N Fujishiro 1
+ZT SD 10U
+ZTSD b1 (SS) 3 2 2 0 0 0
+ZTSD b2 (CF) 3 1 2 2 0 1
+ZTSD b3 (2B) 2 1 0 0 1 1
+ZTSD b4 3 1 2 2 0 1
+ZTSD b5 (1B) 2 0 0 0 0 1
+ZTSD b6 (C) 2 0 2 2 0 0
+ZTSD b7 (LF, P) 1 0 0 0 1 0
+ZTSD b8 (P) 2 0 0 0 0 0
+ZTSD b9 (3B) 2 1 1 0 0 0
+ZTSD b10 (RF) 2 1 1 0 0 1
+ZTSD b11 2 0 1 1 0 0
+TEAM 24 7 11 7 2 5
+2B: ZTSD b2, ZTSD b4
+TB: ZTSD b2 3, ZTSD b4 3, ZTSD b1 2, ZTSD b6 2, ZTSD b10 1, ZTSD b9 1, ZTSD b11 1
+SB: ZTSD b1, ZTSD b2, ZTSD b10, ZTSD b6
+ZTSD b8 4.0 5 3 3 2 3
+ZTSD b7 1.0 0 0 0 0 3
+TEAM 5.0 5 3 3 2 6
+Pitches-Strikes: ZTSD b8 51-30, ZTSD b7 12-9
+Batters Faced: ZTSD b8 18, ZTSD b7 3

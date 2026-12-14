@@ -23,6 +23,7 @@ GC_EVENTS = {
     '2026-12-05': '93b53f8e-903d-4ac1-8eb3-c0c10280e71a', '2026-12-05b': '2faf9195-89bd-4da5-a307-53dceb044338',
     '2026-12-06': '66712e6d-c7cc-4d6c-807d-49cd2c9245fd', '2026-12-06b': '4c21176a-a417-4980-b6cf-7143541ad9d2',
     '2026-12-12': '0d2bfc53-e0e4-4355-815f-fe65feb4b3e9', '2026-12-12b': 'd6b2fd91-a03b-4baf-9c89-1d598e2ab369',
+    '2026-12-13': 'cb0af40b-1106-40f0-a514-625a4373fc8c',
 }
 PITCH_NAMES = {'B': 'Ball', 'I': 'Intentional ball', 'C': 'Called strike', 'S': 'Swinging strike', 'F': 'Foul',
                'U': 'Foul bunt', 'T': 'Foul tip', 'X': 'In play'}
